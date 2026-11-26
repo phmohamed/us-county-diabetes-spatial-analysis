@@ -1,0 +1,2922 @@
+fips,county,state,DIABETES,cluster
+01001,Autauga,AL,11.4,High-High
+01003,Baldwin,AL,10.4,Not significant
+01005,Barbour,AL,16.5,High-High
+01007,Bibb,AL,13.9,High-High
+01009,Blount,AL,11.3,Not significant
+01011,Bullock,AL,21.3,High-High
+01013,Butler,AL,15.2,High-High
+01015,Calhoun,AL,12.9,Not significant
+01017,Chambers,AL,14.5,Not significant
+01019,Cherokee,AL,11.8,Not significant
+01021,Chilton,AL,12.0,High-High
+01023,Choctaw,AL,15.0,High-High
+01025,Clarke,AL,14.9,High-High
+01027,Clay,AL,12.9,Not significant
+01029,Cleburne,AL,11.7,Not significant
+01031,Coffee,AL,12.7,Not significant
+01033,Colbert,AL,12.1,Not significant
+01035,Conecuh,AL,16.8,High-High
+01037,Coosa,AL,13.5,Not significant
+01039,Covington,AL,12.8,Not significant
+01041,Crenshaw,AL,13.4,High-High
+01043,Cullman,AL,11.0,Not significant
+01045,Dale,AL,13.7,Not significant
+01047,Dallas,AL,18.1,High-High
+01049,DeKalb,AL,13.3,Not significant
+01051,Elmore,AL,11.4,High-High
+01053,Escambia,AL,15.6,Not significant
+01055,Etowah,AL,13.4,Not significant
+01057,Fayette,AL,13.1,Not significant
+01059,Franklin,AL,13.9,Not significant
+01061,Geneva,AL,13.0,Not significant
+01063,Greene,AL,21.1,High-High
+01065,Hale,AL,16.3,High-High
+01067,Henry,AL,12.8,High-High
+01069,Houston,AL,13.1,Not significant
+01071,Jackson,AL,12.7,Not significant
+01073,Jefferson,AL,13.5,Not significant
+01075,Lamar,AL,12.9,High-High
+01077,Lauderdale,AL,11.0,Not significant
+01079,Lawrence,AL,12.5,Not significant
+01081,Lee,AL,12.7,High-High
+01083,Limestone,AL,10.9,Not significant
+01085,Lowndes,AL,19.4,High-High
+01087,Macon,AL,17.7,High-High
+01089,Madison,AL,10.9,Not significant
+01091,Marengo,AL,16.1,High-High
+01093,Marion,AL,12.3,Not significant
+01095,Marshall,AL,12.4,Not significant
+01097,Mobile,AL,14.1,Not significant
+01099,Monroe,AL,15.6,High-High
+01101,Montgomery,AL,14.8,High-High
+01103,Morgan,AL,12.3,Not significant
+01105,Perry,AL,20.5,High-High
+01107,Pickens,AL,15.2,High-High
+01109,Pike,AL,14.6,High-High
+01111,Randolph,AL,12.7,Not significant
+01113,Russell,AL,15.3,High-High
+01115,St. Clair,AL,10.9,Not significant
+01117,Shelby,AL,9.6,Not significant
+01119,Sumter,AL,18.2,High-High
+01121,Talladega,AL,14.2,Not significant
+01123,Tallapoosa,AL,12.7,Not significant
+01125,Tuscaloosa,AL,12.4,High-High
+01127,Walker,AL,12.2,Not significant
+01129,Washington,AL,13.3,Not significant
+01131,Wilcox,AL,19.1,High-High
+01133,Winston,AL,12.7,Not significant
+04001,Apache,AZ,15.3,Not significant
+04003,Cochise,AZ,10.6,Not significant
+04005,Coconino,AZ,9.8,Not significant
+04007,Gila,AZ,10.5,Not significant
+04009,Graham,AZ,10.9,Not significant
+04011,Greenlee,AZ,10.1,Not significant
+04012,La Paz,AZ,11.5,Not significant
+04013,Maricopa,AZ,9.6,Not significant
+04015,Mohave,AZ,9.7,Not significant
+04017,Navajo,AZ,12.3,Not significant
+04019,Pima,AZ,9.5,Not significant
+04021,Pinal,AZ,10.9,Not significant
+04023,Santa Cruz,AZ,13.2,Not significant
+04025,Yavapai,AZ,8.0,Not significant
+04027,Yuma,AZ,12.9,Not significant
+05001,Arkansas,AR,12.1,High-High
+05003,Ashley,AR,14.2,High-High
+05005,Baxter,AR,10.3,Not significant
+05007,Benton,AR,9.8,Not significant
+05009,Boone,AR,10.4,Not significant
+05011,Bradley,AR,14.3,Not significant
+05013,Calhoun,AR,11.3,High-High
+05015,Carroll,AR,11.4,Not significant
+05017,Chicot,AR,16.1,High-High
+05019,Clark,AR,12.9,Not significant
+05021,Clay,AR,11.1,Not significant
+05023,Cleburne,AR,10.7,Not significant
+05025,Cleveland,AR,11.6,Not significant
+05027,Columbia,AR,13.5,High-High
+05029,Conway,AR,12.4,Not significant
+05031,Craighead,AR,11.2,Not significant
+05033,Crawford,AR,10.9,Not significant
+05035,Crittenden,AR,14.8,High-High
+05037,Cross,AR,13.4,High-High
+05039,Dallas,AR,12.7,Not significant
+05041,Desha,AR,17.1,High-High
+05043,Drew,AR,13.5,Not significant
+05045,Faulkner,AR,10.9,Not significant
+05047,Franklin,AR,11.7,Not significant
+05049,Fulton,AR,12.4,Not significant
+05051,Garland,AR,11.1,Not significant
+05053,Grant,AR,9.8,Not significant
+05055,Greene,AR,11.0,Not significant
+05057,Hempstead,AR,13.6,Not significant
+05059,Hot Spring,AR,11.6,Not significant
+05061,Howard,AR,12.5,Not significant
+05063,Independence,AR,11.4,Not significant
+05065,Izard,AR,12.0,Not significant
+05067,Jackson,AR,13.7,Not significant
+05069,Jefferson,AR,15.1,Not significant
+05071,Johnson,AR,12.4,Not significant
+05073,Lafayette,AR,15.3,High-High
+05075,Lawrence,AR,12.0,Not significant
+05077,Lee,AR,17.1,High-High
+05079,Lincoln,AR,13.5,High-High
+05081,Little River,AR,12.4,Not significant
+05083,Logan,AR,11.3,Not significant
+05085,Lonoke,AR,10.1,Not significant
+05087,Madison,AR,11.3,Not significant
+05089,Marion,AR,11.1,Not significant
+05091,Miller,AR,13.1,Not significant
+05093,Mississippi,AR,13.4,Not significant
+05095,Monroe,AR,14.3,High-High
+05097,Montgomery,AR,11.4,Not significant
+05099,Nevada,AR,14.2,Not significant
+05101,Newton,AR,10.9,Not significant
+05103,Ouachita,AR,13.9,Not significant
+05105,Perry,AR,10.8,Not significant
+05107,Phillips,AR,17.2,High-High
+05109,Pike,AR,11.4,Not significant
+05111,Poinsett,AR,12.1,Not significant
+05113,Polk,AR,11.8,Not significant
+05115,Pope,AR,11.4,Not significant
+05117,Prairie,AR,11.3,Not significant
+05119,Pulaski,AR,11.5,Not significant
+05121,Randolph,AR,12.2,Not significant
+05123,St. Francis,AR,16.6,High-High
+05125,Saline,AR,9.5,Not significant
+05127,Scott,AR,11.7,Not significant
+05129,Searcy,AR,12.5,Not significant
+05131,Sebastian,AR,11.5,Not significant
+05133,Sevier,AR,13.7,Not significant
+05135,Sharp,AR,11.7,Not significant
+05137,Stone,AR,12.0,Not significant
+05139,Union,AR,13.0,Not significant
+05141,Van Buren,AR,11.5,Not significant
+05143,Washington,AR,10.7,Not significant
+05145,White,AR,10.9,Not significant
+05147,Woodruff,AR,13.7,Not significant
+05149,Yell,AR,12.2,Not significant
+06001,Alameda,CA,10.1,Not significant
+06003,Alpine,CA,8.5,Not significant
+06005,Amador,CA,8.6,Not significant
+06007,Butte,CA,9.9,Not significant
+06009,Calaveras,CA,9.1,Not significant
+06011,Colusa,CA,12.2,Not significant
+06013,Contra Costa,CA,9.6,Not significant
+06015,Del Norte,CA,10.2,Not significant
+06017,El Dorado,CA,8.0,Not significant
+06019,Fresno,CA,12.4,Not significant
+06021,Glenn,CA,11.1,Not significant
+06023,Humboldt,CA,10.0,Not significant
+06025,Imperial,CA,14.6,Not significant
+06027,Inyo,CA,9.4,Not significant
+06029,Kern,CA,13.3,Not significant
+06031,Kings,CA,12.9,Not significant
+06033,Lake,CA,10.7,Not significant
+06035,Lassen,CA,10.6,Not significant
+06037,Los Angeles,CA,11.6,Not significant
+06039,Madera,CA,12.8,Not significant
+06041,Marin,CA,7.5,Not significant
+06043,Mariposa,CA,9.4,Not significant
+06045,Mendocino,CA,10.4,Not significant
+06047,Merced,CA,13.3,Not significant
+06049,Modoc,CA,10.3,Not significant
+06051,Mono,CA,8.9,Not significant
+06053,Monterey,CA,11.6,Not significant
+06055,Napa,CA,9.3,Not significant
+06057,Nevada,CA,8.0,Not significant
+06059,Orange,CA,10.1,Not significant
+06061,Placer,CA,7.9,Not significant
+06063,Plumas,CA,9.0,Not significant
+06065,Riverside,CA,11.3,Not significant
+06067,Sacramento,CA,10.3,Not significant
+06069,San Benito,CA,10.5,Not significant
+06071,San Bernardino,CA,11.8,Not significant
+06073,San Diego,CA,9.4,Not significant
+06075,San Francisco,CA,9.3,Not significant
+06077,San Joaquin,CA,11.7,Not significant
+06079,San Luis Obispo,CA,8.6,Not significant
+06081,San Mateo,CA,9.0,Not significant
+06083,Santa Barbara,CA,10.3,Not significant
+06085,Santa Clara,CA,9.8,Not significant
+06087,Santa Cruz,CA,9.0,Not significant
+06089,Shasta,CA,9.4,Not significant
+06091,Sierra,CA,10.1,Not significant
+06093,Siskiyou,CA,9.9,Not significant
+06095,Solano,CA,10.5,Not significant
+06097,Sonoma,CA,8.6,Not significant
+06099,Stanislaus,CA,11.2,Not significant
+06101,Sutter,CA,11.4,Not significant
+06103,Tehama,CA,10.6,Not significant
+06105,Trinity,CA,10.7,Not significant
+06107,Tulare,CA,13.1,Not significant
+06109,Tuolumne,CA,8.9,Not significant
+06111,Ventura,CA,9.9,Not significant
+06113,Yolo,CA,10.1,Not significant
+06115,Yuba,CA,11.0,Not significant
+08001,Adams,CO,9.9,Low-Low
+08003,Alamosa,CO,11.2,Not significant
+08005,Arapahoe,CO,8.0,Low-Low
+08007,Archuleta,CO,8.0,Not significant
+08009,Baca,CO,10.0,Not significant
+08011,Bent,CO,13.1,Not significant
+08013,Boulder,CO,6.7,Low-Low
+08014,Broomfield,CO,6.5,Low-Low
+08015,Chaffee,CO,7.8,Not significant
+08017,Cheyenne,CO,8.7,Not significant
+08019,Clear Creek,CO,6.8,Low-Low
+08021,Conejos,CO,11.0,Not significant
+08023,Costilla,CO,12.1,Not significant
+08025,Crowley,CO,11.3,Not significant
+08027,Custer,CO,7.8,Not significant
+08029,Delta,CO,8.8,Low-Low
+08031,Denver,CO,7.8,Low-Low
+08033,Dolores,CO,8.8,Low-Low
+08035,Douglas,CO,6.0,Low-Low
+08037,Eagle,CO,7.5,Low-Low
+08039,Elbert,CO,6.9,Low-Low
+08041,El Paso,CO,8.4,Not significant
+08043,Fremont,CO,9.3,Not significant
+08045,Garfield,CO,8.1,Low-Low
+08047,Gilpin,CO,7.3,Low-Low
+08049,Grand,CO,7.2,Low-Low
+08051,Gunnison,CO,7.1,Low-Low
+08053,Hinsdale,CO,6.4,Low-Low
+08055,Huerfano,CO,9.4,Not significant
+08057,Jackson,CO,9.8,Low-Low
+08059,Jefferson,CO,7.2,Low-Low
+08061,Kiowa,CO,8.3,Not significant
+08063,Kit Carson,CO,9.1,Not significant
+08065,Lake,CO,7.8,Not significant
+08067,La Plata,CO,7.5,Low-Low
+08069,Larimer,CO,6.9,Low-Low
+08071,Las Animas,CO,10.4,Not significant
+08073,Lincoln,CO,9.4,Low-Low
+08075,Logan,CO,9.8,Not significant
+08077,Mesa,CO,8.1,Low-Low
+08079,Mineral,CO,7.3,Low-Low
+08081,Moffat,CO,9.2,Not significant
+08083,Montezuma,CO,8.9,Not significant
+08085,Montrose,CO,8.5,Low-Low
+08087,Morgan,CO,9.9,Not significant
+08089,Otero,CO,11.7,Not significant
+08091,Ouray,CO,6.6,Low-Low
+08093,Park,CO,7.2,Low-Low
+08095,Phillips,CO,9.6,Not significant
+08097,Pitkin,CO,6.5,Low-Low
+08099,Prowers,CO,10.8,Not significant
+08101,Pueblo,CO,10.4,Not significant
+08103,Rio Blanco,CO,8.0,Low-Low
+08105,Rio Grande,CO,9.6,Not significant
+08107,Routt,CO,6.8,Low-Low
+08109,Saguache,CO,10.7,Not significant
+08111,San Juan,CO,7.8,Low-Low
+08113,San Miguel,CO,7.1,Low-Low
+08115,Sedgwick,CO,9.0,Not significant
+08117,Summit,CO,7.2,Low-Low
+08119,Teller,CO,7.1,Low-Low
+08121,Washington,CO,8.2,Not significant
+08123,Weld,CO,9.3,Low-Low
+08125,Yuma,CO,9.2,Not significant
+09110,Capitol,CT,9.2,Low-Low
+09120,Greater Bridgeport,CT,9.2,Low-Low
+09130,Lower Connecticut River Valley,CT,7.3,Not significant
+09140,Naugatuck Valley,CT,8.8,Not significant
+09150,Northeastern Connecticut,CT,8.0,Not significant
+09160,Northwest Hills,CT,7.9,Not significant
+09170,South Central Connecticut,CT,9.2,Low-Low
+09180,Southeastern Connecticut,CT,8.8,Not significant
+09190,Western Connecticut,CT,7.4,Low-Low
+10001,Kent,DE,12.4,Not significant
+10003,New Castle,DE,10.7,Not significant
+10005,Sussex,DE,9.8,Not significant
+11001,District of Columbia,DC,8.5,Not significant
+12001,Alachua,FL,11.2,Not significant
+12003,Baker,FL,11.0,Not significant
+12005,Bay,FL,10.0,Not significant
+12007,Bradford,FL,12.4,Not significant
+12009,Brevard,FL,10.0,Not significant
+12011,Broward,FL,11.4,Not significant
+12013,Calhoun,FL,12.8,Not significant
+12015,Charlotte,FL,9.8,Not significant
+12017,Citrus,FL,10.2,Not significant
+12019,Clay,FL,10.3,Not significant
+12021,Collier,FL,9.5,Not significant
+12023,Columbia,FL,12.4,Not significant
+12027,DeSoto,FL,14.7,Not significant
+12029,Dixie,FL,12.3,Not significant
+12031,Duval,FL,11.8,Not significant
+12033,Escambia,FL,11.4,Not significant
+12035,Flagler,FL,9.3,Not significant
+12037,Franklin,FL,11.2,Not significant
+12039,Gadsden,FL,15.6,Not significant
+12041,Gilchrist,FL,10.2,Not significant
+12043,Glades,FL,14.4,Not significant
+12045,Gulf,FL,10.9,Not significant
+12047,Hamilton,FL,14.7,Not significant
+12049,Hardee,FL,14.4,Not significant
+12051,Hendry,FL,16.1,Not significant
+12053,Hernando,FL,11.2,Not significant
+12055,Highlands,FL,12.6,Not significant
+12057,Hillsborough,FL,11.5,Not significant
+12059,Holmes,FL,11.9,Not significant
+12061,Indian River,FL,9.5,Not significant
+12063,Jackson,FL,13.1,Not significant
+12065,Jefferson,FL,12.2,Not significant
+12067,Lafayette,FL,12.8,Not significant
+12069,Lake,FL,10.9,Not significant
+12071,Lee,FL,10.8,Not significant
+12073,Leon,FL,11.3,Not significant
+12075,Levy,FL,11.9,Not significant
+12077,Liberty,FL,13.0,Not significant
+12079,Madison,FL,13.3,Not significant
+12081,Manatee,FL,10.1,Not significant
+12083,Marion,FL,10.9,Not significant
+12085,Martin,FL,9.4,Not significant
+12086,Miami-Dade,FL,13.3,Not significant
+12087,Monroe,FL,9.7,Not significant
+12089,Nassau,FL,8.6,Not significant
+12091,Okaloosa,FL,9.6,Not significant
+12093,Okeechobee,FL,12.8,Not significant
+12095,Orange,FL,11.5,Not significant
+12097,Osceola,FL,12.7,Not significant
+12099,Palm Beach,FL,10.6,Not significant
+12101,Pasco,FL,10.3,Not significant
+12103,Pinellas,FL,9.8,Not significant
+12105,Polk,FL,11.8,Not significant
+12107,Putnam,FL,13.4,Not significant
+12109,St. Johns,FL,8.2,Not significant
+12111,St. Lucie,FL,11.2,Not significant
+12113,Santa Rosa,FL,9.3,Not significant
+12115,Sarasota,FL,8.4,Not significant
+12117,Seminole,FL,9.8,Not significant
+12119,Sumter,FL,9.1,Not significant
+12121,Suwannee,FL,11.9,Not significant
+12123,Taylor,FL,12.8,Not significant
+12125,Union,FL,12.9,Not significant
+12127,Volusia,FL,10.3,Not significant
+12129,Wakulla,FL,10.8,Not significant
+12131,Walton,FL,9.7,Not significant
+12133,Washington,FL,12.6,Not significant
+13001,Appling,GA,14.6,High-High
+13003,Atkinson,GA,16.5,High-High
+13005,Bacon,GA,13.0,High-High
+13007,Baker,GA,16.9,High-High
+13009,Baldwin,GA,14.5,High-High
+13011,Banks,GA,11.5,Not significant
+13013,Barrow,GA,11.6,Not significant
+13015,Bartow,GA,10.8,Not significant
+13017,Ben Hill,GA,16.0,High-High
+13019,Berrien,GA,13.5,High-High
+13021,Bibb,GA,15.2,Not significant
+13023,Bleckley,GA,12.8,High-High
+13025,Brantley,GA,11.9,Not significant
+13027,Brooks,GA,15.7,Not significant
+13029,Bryan,GA,9.8,Not significant
+13031,Bulloch,GA,12.9,High-High
+13033,Burke,GA,15.2,High-High
+13035,Butts,GA,12.6,Not significant
+13037,Calhoun,GA,17.1,High-High
+13039,Camden,GA,11.7,Not significant
+13043,Candler,GA,13.9,High-High
+13045,Carroll,GA,12.2,Not significant
+13047,Catoosa,GA,10.3,Not significant
+13049,Charlton,GA,15.4,Not significant
+13051,Chatham,GA,12.1,Not significant
+13053,Chattahoochee,GA,14.2,High-High
+13055,Chattooga,GA,13.5,Not significant
+13057,Cherokee,GA,9.5,Not significant
+13059,Clarke,GA,13.3,Not significant
+13061,Clay,GA,16.1,High-High
+13063,Clayton,GA,16.1,Not significant
+13065,Clinch,GA,14.8,High-High
+13067,Cobb,GA,10.1,Not significant
+13069,Coffee,GA,15.0,High-High
+13071,Colquitt,GA,14.8,High-High
+13073,Columbia,GA,10.7,Not significant
+13075,Cook,GA,14.4,High-High
+13077,Coweta,GA,10.8,Not significant
+13079,Crawford,GA,12.1,High-High
+13081,Crisp,GA,16.0,High-High
+13083,Dade,GA,10.2,Not significant
+13085,Dawson,GA,9.6,Not significant
+13087,Decatur,GA,15.3,High-High
+13089,DeKalb,GA,12.3,Not significant
+13091,Dodge,GA,13.9,High-High
+13093,Dooly,GA,15.2,High-High
+13095,Dougherty,GA,17.1,High-High
+13097,Douglas,GA,12.7,Not significant
+13099,Early,GA,15.4,High-High
+13101,Echols,GA,12.3,Not significant
+13103,Effingham,GA,10.6,Not significant
+13105,Elbert,GA,13.3,Not significant
+13107,Emanuel,GA,14.7,High-High
+13109,Evans,GA,14.8,Not significant
+13111,Fannin,GA,11.1,Not significant
+13113,Fayette,GA,10.0,Not significant
+13115,Floyd,GA,12.6,Not significant
+13117,Forsyth,GA,8.8,Not significant
+13119,Franklin,GA,12.4,Not significant
+13121,Fulton,GA,10.7,Not significant
+13123,Gilmer,GA,10.8,Not significant
+13125,Glascock,GA,11.8,High-High
+13127,Glynn,GA,12.0,Not significant
+13129,Gordon,GA,12.2,Not significant
+13131,Grady,GA,14.0,High-High
+13133,Greene,GA,10.9,Not significant
+13135,Gwinnett,GA,12.0,Not significant
+13137,Habersham,GA,11.1,Not significant
+13139,Hall,GA,11.8,Not significant
+13141,Hancock,GA,18.3,High-High
+13143,Haralson,GA,11.0,Not significant
+13145,Harris,GA,9.9,Low-High
+13147,Hart,GA,11.9,Not significant
+13149,Heard,GA,11.9,Not significant
+13151,Henry,GA,12.4,Not significant
+13153,Houston,GA,12.2,High-High
+13155,Irwin,GA,13.5,High-High
+13157,Jackson,GA,10.4,Not significant
+13159,Jasper,GA,12.1,Not significant
+13161,Jeff Davis,GA,14.4,High-High
+13163,Jefferson,GA,15.5,High-High
+13165,Jenkins,GA,16.3,High-High
+13167,Johnson,GA,15.3,Not significant
+13169,Jones,GA,12.0,Not significant
+13171,Lamar,GA,12.1,Not significant
+13173,Lanier,GA,14.6,High-High
+13175,Laurens,GA,13.9,High-High
+13177,Lee,GA,10.7,Low-High
+13179,Liberty,GA,13.9,Not significant
+13181,Lincoln,GA,13.2,Not significant
+13183,Long,GA,13.0,High-High
+13185,Lowndes,GA,13.4,High-High
+13187,Lumpkin,GA,10.8,Not significant
+13189,McDuffie,GA,13.8,High-High
+13191,McIntosh,GA,14.5,Not significant
+13193,Macon,GA,18.5,Not significant
+13195,Madison,GA,12.4,Not significant
+13197,Marion,GA,14.3,High-High
+13199,Meriwether,GA,14.0,Not significant
+13201,Miller,GA,13.9,High-High
+13205,Mitchell,GA,15.6,High-High
+13207,Monroe,GA,10.9,Not significant
+13209,Montgomery,GA,13.5,High-High
+13211,Morgan,GA,10.1,Not significant
+13213,Murray,GA,11.6,Not significant
+13215,Muscogee,GA,14.1,High-High
+13217,Newton,GA,13.3,Not significant
+13219,Oconee,GA,8.3,Not significant
+13221,Oglethorpe,GA,11.4,Not significant
+13223,Paulding,GA,10.9,Not significant
+13225,Peach,GA,13.4,High-High
+13227,Pickens,GA,10.3,Not significant
+13229,Pierce,GA,12.1,High-High
+13231,Pike,GA,10.2,Not significant
+13233,Polk,GA,12.5,Not significant
+13235,Pulaski,GA,13.8,High-High
+13237,Putnam,GA,12.7,Not significant
+13239,Quitman,GA,16.0,High-High
+13241,Rabun,GA,10.9,Not significant
+13243,Randolph,GA,18.9,High-High
+13245,Richmond,GA,15.9,Not significant
+13247,Rockdale,GA,14.7,Not significant
+13249,Schley,GA,12.1,High-High
+13251,Screven,GA,14.1,High-High
+13253,Seminole,GA,13.4,High-High
+13255,Spalding,GA,13.6,Not significant
+13257,Stephens,GA,12.1,Not significant
+13259,Stewart,GA,18.4,High-High
+13261,Sumter,GA,15.1,High-High
+13263,Talbot,GA,16.0,Not significant
+13265,Taliaferro,GA,15.7,Not significant
+13267,Tattnall,GA,15.0,Not significant
+13269,Taylor,GA,16.0,Not significant
+13271,Telfair,GA,17.6,High-High
+13273,Terrell,GA,17.3,High-High
+13275,Thomas,GA,13.1,High-High
+13277,Tift,GA,14.3,High-High
+13279,Toombs,GA,13.6,High-High
+13281,Towns,GA,10.3,Not significant
+13283,Treutlen,GA,16.1,High-High
+13285,Troup,GA,13.3,Not significant
+13287,Turner,GA,15.6,Not significant
+13289,Twiggs,GA,13.7,Not significant
+13291,Union,GA,10.2,Not significant
+13293,Upson,GA,13.5,Not significant
+13295,Walker,GA,11.1,Not significant
+13297,Walton,GA,11.3,Not significant
+13299,Ware,GA,14.7,Not significant
+13301,Warren,GA,15.5,High-High
+13303,Washington,GA,15.9,High-High
+13305,Wayne,GA,14.1,Not significant
+13307,Webster,GA,15.5,High-High
+13309,Wheeler,GA,15.1,High-High
+13311,White,GA,10.1,Not significant
+13313,Whitfield,GA,13.0,Not significant
+13315,Wilcox,GA,15.2,High-High
+13317,Wilkes,GA,14.4,Not significant
+13319,Wilkinson,GA,14.1,High-High
+13321,Worth,GA,13.6,High-High
+16001,Ada,ID,8.0,Not significant
+16003,Adams,ID,9.3,Not significant
+16005,Bannock,ID,9.1,Not significant
+16007,Bear Lake,ID,9.0,Not significant
+16009,Benewah,ID,10.0,Not significant
+16011,Bingham,ID,10.1,Not significant
+16013,Blaine,ID,7.7,Not significant
+16015,Boise,ID,8.2,Not significant
+16017,Bonner,ID,8.4,Not significant
+16019,Bonneville,ID,8.9,Not significant
+16021,Boundary,ID,9.4,Not significant
+16023,Butte,ID,11.1,Not significant
+16025,Camas,ID,8.4,Not significant
+16027,Canyon,ID,10.5,Not significant
+16029,Caribou,ID,8.7,Not significant
+16031,Cassia,ID,10.2,Not significant
+16033,Clark,ID,11.5,Not significant
+16035,Clearwater,ID,9.2,Not significant
+16037,Custer,ID,9.0,Not significant
+16039,Elmore,ID,10.2,Not significant
+16041,Franklin,ID,8.5,Not significant
+16043,Fremont,ID,9.0,Not significant
+16045,Gem,ID,8.7,Not significant
+16047,Gooding,ID,11.0,Not significant
+16049,Idaho,ID,8.8,Not significant
+16051,Jefferson,ID,8.7,Not significant
+16053,Jerome,ID,11.7,Not significant
+16055,Kootenai,ID,8.0,Not significant
+16057,Latah,ID,8.4,Not significant
+16059,Lemhi,ID,8.6,Not significant
+16061,Lewis,ID,10.5,Not significant
+16063,Lincoln,ID,10.4,Not significant
+16065,Madison,ID,10.7,Not significant
+16067,Minidoka,ID,11.0,Not significant
+16069,Nez Perce,ID,8.8,Not significant
+16071,Oneida,ID,8.4,Not significant
+16073,Owyhee,ID,11.1,Not significant
+16075,Payette,ID,9.6,Not significant
+16077,Power,ID,10.6,Not significant
+16079,Shoshone,ID,10.2,Not significant
+16081,Teton,ID,8.0,Not significant
+16083,Twin Falls,ID,9.9,Not significant
+16085,Valley,ID,9.2,Not significant
+16087,Washington,ID,10.7,Not significant
+17001,Adams,IL,9.6,Not significant
+17003,Alexander,IL,13.8,Not significant
+17005,Bond,IL,10.3,Not significant
+17007,Boone,IL,10.4,Not significant
+17009,Brown,IL,11.4,Not significant
+17011,Bureau,IL,10.1,Not significant
+17013,Calhoun,IL,8.5,Not significant
+17015,Carroll,IL,10.3,Not significant
+17017,Cass,IL,11.2,Not significant
+17019,Champaign,IL,10.6,Not significant
+17021,Christian,IL,10.1,Not significant
+17023,Clark,IL,9.4,Not significant
+17025,Clay,IL,10.9,Not significant
+17027,Clinton,IL,9.3,Not significant
+17029,Coles,IL,10.4,Not significant
+17031,Cook,IL,10.7,Not significant
+17033,Crawford,IL,9.9,Not significant
+17035,Cumberland,IL,9.2,Not significant
+17037,DeKalb,IL,10.6,Not significant
+17039,De Witt,IL,9.6,Not significant
+17041,Douglas,IL,9.8,Not significant
+17043,DuPage,IL,8.5,Not significant
+17045,Edgar,IL,10.2,Not significant
+17047,Edwards,IL,10.7,Not significant
+17049,Effingham,IL,9.2,Not significant
+17051,Fayette,IL,11.0,Not significant
+17053,Ford,IL,10.0,Not significant
+17055,Franklin,IL,10.9,Not significant
+17057,Fulton,IL,10.4,Not significant
+17059,Gallatin,IL,10.5,Not significant
+17061,Greene,IL,10.2,Not significant
+17063,Grundy,IL,9.1,Not significant
+17065,Hamilton,IL,10.7,Not significant
+17067,Hancock,IL,9.7,Not significant
+17069,Hardin,IL,10.5,Not significant
+17071,Henderson,IL,9.8,Not significant
+17073,Henry,IL,9.2,Not significant
+17075,Iroquois,IL,10.6,Not significant
+17077,Jackson,IL,11.8,Not significant
+17079,Jasper,IL,9.1,Not significant
+17081,Jefferson,IL,10.6,Not significant
+17083,Jersey,IL,9.2,Not significant
+17085,Jo Daviess,IL,9.0,Not significant
+17087,Johnson,IL,11.3,Not significant
+17089,Kane,IL,10.1,Not significant
+17091,Kankakee,IL,11.3,Not significant
+17093,Kendall,IL,9.1,Not significant
+17095,Knox,IL,10.9,Not significant
+17097,Lake,IL,9.8,Not significant
+17099,LaSalle,IL,10.0,Not significant
+17101,Lawrence,IL,11.2,Not significant
+17103,Lee,IL,10.2,Not significant
+17105,Livingston,IL,9.9,Not significant
+17107,Logan,IL,9.9,Not significant
+17109,McDonough,IL,10.8,Not significant
+17111,McHenry,IL,8.8,Not significant
+17113,McLean,IL,9.5,Not significant
+17115,Macon,IL,10.8,Not significant
+17117,Macoupin,IL,9.9,Not significant
+17119,Madison,IL,9.5,Not significant
+17121,Marion,IL,10.6,Not significant
+17123,Marshall,IL,9.7,Not significant
+17125,Mason,IL,10.0,Not significant
+17127,Massac,IL,10.8,Not significant
+17129,Menard,IL,9.0,Not significant
+17131,Mercer,IL,9.6,Not significant
+17133,Monroe,IL,7.8,Not significant
+17135,Montgomery,IL,10.1,Not significant
+17137,Morgan,IL,10.3,Not significant
+17139,Moultrie,IL,9.5,Not significant
+17141,Ogle,IL,9.7,Not significant
+17143,Peoria,IL,10.9,Not significant
+17145,Perry,IL,11.2,Not significant
+17147,Piatt,IL,8.4,Not significant
+17149,Pike,IL,10.4,Not significant
+17151,Pope,IL,9.8,Not significant
+17153,Pulaski,IL,14.5,Not significant
+17155,Putnam,IL,8.9,Not significant
+17157,Randolph,IL,10.5,Not significant
+17159,Richland,IL,9.9,Not significant
+17161,Rock Island,IL,10.8,Not significant
+17163,St. Clair,IL,11.2,Not significant
+17165,Saline,IL,10.6,Not significant
+17167,Sangamon,IL,9.8,Not significant
+17169,Schuyler,IL,11.0,Not significant
+17171,Scott,IL,9.4,Not significant
+17173,Shelby,IL,9.6,Not significant
+17175,Stark,IL,9.7,Not significant
+17177,Stephenson,IL,10.4,Not significant
+17179,Tazewell,IL,9.1,Not significant
+17181,Union,IL,10.9,Not significant
+17183,Vermilion,IL,11.7,Not significant
+17185,Wabash,IL,10.4,Not significant
+17187,Warren,IL,10.3,Not significant
+17189,Washington,IL,9.0,Not significant
+17191,Wayne,IL,10.5,Not significant
+17193,White,IL,11.1,Not significant
+17195,Whiteside,IL,10.2,Not significant
+17197,Will,IL,9.5,Not significant
+17199,Williamson,IL,10.0,Not significant
+17201,Winnebago,IL,11.7,Not significant
+17203,Woodford,IL,8.6,Not significant
+18001,Adams,IN,12.1,Not significant
+18003,Allen,IN,11.8,Not significant
+18005,Bartholomew,IN,11.0,Not significant
+18007,Benton,IN,11.9,Not significant
+18009,Blackford,IN,12.7,Not significant
+18011,Boone,IN,9.3,Not significant
+18013,Brown,IN,10.3,Not significant
+18015,Carroll,IN,10.9,Not significant
+18017,Cass,IN,12.7,Not significant
+18019,Clark,IN,10.9,Not significant
+18021,Clay,IN,11.5,Not significant
+18023,Clinton,IN,11.7,Not significant
+18025,Crawford,IN,13.5,Not significant
+18027,Daviess,IN,12.0,Not significant
+18029,Dearborn,IN,9.9,Not significant
+18031,Decatur,IN,10.4,Not significant
+18033,DeKalb,IN,10.8,Not significant
+18035,Delaware,IN,12.9,Not significant
+18037,Dubois,IN,10.7,Not significant
+18039,Elkhart,IN,12.2,Not significant
+18041,Fayette,IN,12.3,Not significant
+18043,Floyd,IN,10.6,Not significant
+18045,Fountain,IN,11.2,Not significant
+18047,Franklin,IN,10.7,Not significant
+18049,Fulton,IN,11.5,Not significant
+18051,Gibson,IN,10.8,Not significant
+18053,Grant,IN,13.0,Not significant
+18055,Greene,IN,11.6,Not significant
+18057,Hamilton,IN,8.6,Not significant
+18059,Hancock,IN,9.5,Not significant
+18061,Harrison,IN,10.2,Not significant
+18063,Hendricks,IN,9.9,Not significant
+18065,Henry,IN,11.2,Not significant
+18067,Howard,IN,11.8,Not significant
+18069,Huntington,IN,11.1,Not significant
+18071,Jackson,IN,11.6,Not significant
+18073,Jasper,IN,10.3,Not significant
+18075,Jay,IN,12.2,Not significant
+18077,Jefferson,IN,11.1,Not significant
+18079,Jennings,IN,11.9,Not significant
+18081,Johnson,IN,10.7,Not significant
+18083,Knox,IN,11.4,Not significant
+18085,Kosciusko,IN,10.9,Not significant
+18087,LaGrange,IN,11.1,Not significant
+18089,Lake,IN,12.9,Not significant
+18091,LaPorte,IN,12.5,Not significant
+18093,Lawrence,IN,11.0,Not significant
+18095,Madison,IN,11.8,Not significant
+18097,Marion,IN,12.8,Not significant
+18099,Marshall,IN,11.5,Not significant
+18101,Martin,IN,11.5,Not significant
+18103,Miami,IN,12.5,Not significant
+18105,Monroe,IN,11.0,Not significant
+18107,Montgomery,IN,11.2,Not significant
+18109,Morgan,IN,10.9,Not significant
+18111,Newton,IN,11.4,Not significant
+18113,Noble,IN,11.1,Not significant
+18115,Ohio,IN,10.5,Not significant
+18117,Orange,IN,11.5,Not significant
+18119,Owen,IN,11.1,Not significant
+18121,Parke,IN,12.2,Not significant
+18123,Perry,IN,11.1,Not significant
+18125,Pike,IN,11.2,Not significant
+18127,Porter,IN,10.6,Not significant
+18129,Posey,IN,10.0,Not significant
+18131,Pulaski,IN,11.4,Not significant
+18133,Putnam,IN,11.1,Not significant
+18135,Randolph,IN,11.5,Not significant
+18137,Ripley,IN,10.2,Not significant
+18139,Rush,IN,11.5,Not significant
+18141,St. Joseph,IN,11.7,Not significant
+18143,Scott,IN,11.8,Not significant
+18145,Shelby,IN,11.3,Not significant
+18147,Spencer,IN,10.4,Not significant
+18149,Starke,IN,11.8,Not significant
+18151,Steuben,IN,10.6,Not significant
+18153,Sullivan,IN,12.0,Not significant
+18155,Switzerland,IN,11.7,Not significant
+18157,Tippecanoe,IN,11.6,Not significant
+18159,Tipton,IN,10.4,Not significant
+18161,Union,IN,10.1,Not significant
+18163,Vanderburgh,IN,11.2,Not significant
+18165,Vermillion,IN,11.5,Not significant
+18167,Vigo,IN,12.8,Not significant
+18169,Wabash,IN,10.8,Not significant
+18171,Warren,IN,10.9,Not significant
+18173,Warrick,IN,9.5,Not significant
+18175,Washington,IN,11.9,Not significant
+18177,Wayne,IN,12.1,Not significant
+18179,Wells,IN,10.4,Not significant
+18181,White,IN,11.4,Not significant
+18183,Whitley,IN,10.2,Not significant
+19001,Adair,IA,9.9,Not significant
+19003,Adams,IA,9.5,Not significant
+19005,Allamakee,IA,9.8,Not significant
+19007,Appanoose,IA,11.5,Not significant
+19009,Audubon,IA,9.8,Not significant
+19011,Benton,IA,8.6,Not significant
+19013,Black Hawk,IA,10.8,Not significant
+19015,Boone,IA,8.9,Not significant
+19017,Bremer,IA,8.4,Not significant
+19019,Buchanan,IA,8.9,Not significant
+19021,Buena Vista,IA,11.7,Not significant
+19023,Butler,IA,9.5,Not significant
+19025,Calhoun,IA,9.6,Not significant
+19027,Carroll,IA,9.3,Not significant
+19029,Cass,IA,10.5,Not significant
+19031,Cedar,IA,9.2,Not significant
+19033,Cerro Gordo,IA,9.5,Not significant
+19035,Cherokee,IA,10.2,Not significant
+19037,Chickasaw,IA,9.5,Not significant
+19039,Clarke,IA,11.6,Not significant
+19041,Clay,IA,9.5,Not significant
+19043,Clayton,IA,10.1,Not significant
+19045,Clinton,IA,10.0,Not significant
+19047,Crawford,IA,12.2,Not significant
+19049,Dallas,IA,8.5,Not significant
+19051,Davis,IA,9.7,Not significant
+19053,Decatur,IA,10.6,Not significant
+19055,Delaware,IA,9.5,Not significant
+19057,Des Moines,IA,9.8,Not significant
+19059,Dickinson,IA,8.5,Not significant
+19061,Dubuque,IA,8.8,Not significant
+19063,Emmet,IA,10.0,Not significant
+19065,Fayette,IA,10.1,Not significant
+19067,Floyd,IA,9.8,Not significant
+19069,Franklin,IA,10.9,Not significant
+19071,Fremont,IA,9.3,Not significant
+19073,Greene,IA,9.8,Not significant
+19075,Grundy,IA,8.6,Not significant
+19077,Guthrie,IA,9.1,Not significant
+19079,Hamilton,IA,9.5,Not significant
+19081,Hancock,IA,9.6,Not significant
+19083,Hardin,IA,9.9,Not significant
+19085,Harrison,IA,9.7,Not significant
+19087,Henry,IA,10.2,Not significant
+19089,Howard,IA,9.7,Not significant
+19091,Humboldt,IA,10.2,Not significant
+19093,Ida,IA,9.6,Not significant
+19095,Iowa,IA,9.1,Not significant
+19097,Jackson,IA,9.6,Not significant
+19099,Jasper,IA,9.7,Not significant
+19101,Jefferson,IA,10.1,Not significant
+19103,Johnson,IA,9.7,Not significant
+19105,Jones,IA,9.4,Not significant
+19107,Keokuk,IA,10.4,Not significant
+19109,Kossuth,IA,9.7,Not significant
+19111,Lee,IA,10.0,Not significant
+19113,Linn,IA,9.7,Not significant
+19115,Louisa,IA,10.1,Not significant
+19117,Lucas,IA,10.6,Not significant
+19119,Lyon,IA,9.8,Not significant
+19121,Madison,IA,8.5,Not significant
+19123,Mahaska,IA,9.7,Not significant
+19125,Marion,IA,8.7,Not significant
+19127,Marshall,IA,10.8,Not significant
+19129,Mills,IA,8.8,Not significant
+19131,Mitchell,IA,9.3,Not significant
+19133,Monona,IA,9.9,Not significant
+19135,Monroe,IA,9.1,Not significant
+19137,Montgomery,IA,9.9,Not significant
+19139,Muscatine,IA,10.3,Not significant
+19141,O'Brien,IA,10.0,Not significant
+19143,Osceola,IA,10.6,Not significant
+19145,Page,IA,10.6,Not significant
+19147,Palo Alto,IA,9.4,Not significant
+19149,Plymouth,IA,9.0,Not significant
+19151,Pocahontas,IA,9.8,Not significant
+19153,Polk,IA,9.6,Not significant
+19155,Pottawattamie,IA,9.7,Not significant
+19157,Poweshiek,IA,9.5,Not significant
+19159,Ringgold,IA,9.1,Not significant
+19161,Sac,IA,9.2,Not significant
+19163,Scott,IA,9.4,Not significant
+19165,Shelby,IA,9.3,Not significant
+19167,Sioux,IA,8.9,Not significant
+19169,Story,IA,9.8,Not significant
+19171,Tama,IA,10.7,Not significant
+19173,Taylor,IA,10.0,Not significant
+19175,Union,IA,9.8,Not significant
+19177,Van Buren,IA,10.5,Not significant
+19179,Wapello,IA,11.5,Not significant
+19181,Warren,IA,8.4,Not significant
+19183,Washington,IA,9.6,Not significant
+19185,Wayne,IA,10.0,Not significant
+19187,Webster,IA,10.1,Not significant
+19189,Winnebago,IA,9.3,Not significant
+19191,Winneshiek,IA,8.5,Not significant
+19193,Woodbury,IA,11.0,Not significant
+19195,Worth,IA,9.4,Not significant
+19197,Wright,IA,10.9,Not significant
+20001,Allen,KS,10.1,Not significant
+20003,Anderson,KS,10.2,Not significant
+20005,Atchison,KS,10.0,Not significant
+20007,Barber,KS,10.0,Not significant
+20009,Barton,KS,10.8,Not significant
+20011,Bourbon,KS,10.4,Not significant
+20013,Brown,KS,10.3,Not significant
+20015,Butler,KS,9.3,Not significant
+20017,Chase,KS,10.8,Not significant
+20019,Chautauqua,KS,11.3,Not significant
+20021,Cherokee,KS,10.6,Not significant
+20023,Cheyenne,KS,11.1,Not significant
+20025,Clark,KS,9.5,Not significant
+20027,Clay,KS,9.7,Not significant
+20029,Cloud,KS,10.0,Not significant
+20031,Coffey,KS,9.7,Not significant
+20033,Comanche,KS,9.7,Not significant
+20035,Cowley,KS,10.9,Not significant
+20037,Crawford,KS,10.8,Not significant
+20039,Decatur,KS,9.4,Not significant
+20041,Dickinson,KS,9.3,Not significant
+20043,Doniphan,KS,9.4,Not significant
+20045,Douglas,KS,9.2,Not significant
+20047,Edwards,KS,11.1,Not significant
+20049,Elk,KS,11.0,Not significant
+20051,Ellis,KS,9.7,Not significant
+20053,Ellsworth,KS,9.6,Not significant
+20055,Finney,KS,12.9,Not significant
+20057,Ford,KS,12.9,Not significant
+20059,Franklin,KS,9.6,Not significant
+20061,Geary,KS,12.2,Not significant
+20063,Gove,KS,9.2,Not significant
+20065,Graham,KS,10.2,Not significant
+20067,Grant,KS,10.6,Not significant
+20069,Gray,KS,9.8,Not significant
+20071,Greeley,KS,9.3,Not significant
+20073,Greenwood,KS,10.2,Not significant
+20075,Hamilton,KS,10.6,Not significant
+20077,Harper,KS,11.4,Not significant
+20079,Harvey,KS,10.0,Not significant
+20081,Haskell,KS,11.5,Not significant
+20083,Hodgeman,KS,8.8,Not significant
+20085,Jackson,KS,9.7,Not significant
+20087,Jefferson,KS,8.7,Not significant
+20089,Jewell,KS,10.7,Not significant
+20091,Johnson,KS,8.3,Not significant
+20093,Kearny,KS,11.2,Not significant
+20095,Kingman,KS,9.6,Not significant
+20097,Kiowa,KS,9.3,Not significant
+20099,Labette,KS,10.7,Not significant
+20101,Lane,KS,9.6,Not significant
+20103,Leavenworth,KS,9.6,Not significant
+20105,Lincoln,KS,10.2,Not significant
+20107,Linn,KS,9.2,Not significant
+20109,Logan,KS,10.0,Not significant
+20111,Lyon,KS,11.2,Not significant
+20113,McPherson,KS,8.8,Not significant
+20115,Marion,KS,9.5,Not significant
+20117,Marshall,KS,9.8,Not significant
+20119,Meade,KS,10.3,Not significant
+20121,Miami,KS,8.8,Not significant
+20123,Mitchell,KS,9.8,Not significant
+20125,Montgomery,KS,11.1,Not significant
+20127,Morris,KS,9.6,Not significant
+20129,Morton,KS,11.1,Not significant
+20131,Nemaha,KS,9.0,Not significant
+20133,Neosho,KS,10.6,Not significant
+20135,Ness,KS,9.9,Not significant
+20137,Norton,KS,10.8,Not significant
+20139,Osage,KS,9.6,Not significant
+20141,Osborne,KS,10.0,Not significant
+20143,Ottawa,KS,9.4,Not significant
+20145,Pawnee,KS,10.0,Not significant
+20147,Phillips,KS,9.9,Not significant
+20149,Pottawatomie,KS,8.5,Not significant
+20151,Pratt,KS,9.9,Not significant
+20153,Rawlins,KS,10.4,Not significant
+20155,Reno,KS,10.9,Not significant
+20157,Republic,KS,10.3,Not significant
+20159,Rice,KS,10.0,Not significant
+20161,Riley,KS,10.4,Not significant
+20163,Rooks,KS,9.2,Not significant
+20165,Rush,KS,10.0,Not significant
+20167,Russell,KS,10.2,Not significant
+20169,Saline,KS,10.1,Not significant
+20171,Scott,KS,9.5,Not significant
+20173,Sedgwick,KS,10.9,Not significant
+20175,Seward,KS,13.6,Not significant
+20177,Shawnee,KS,10.3,Not significant
+20179,Sheridan,KS,8.9,Not significant
+20181,Sherman,KS,10.1,Not significant
+20183,Smith,KS,9.2,Not significant
+20185,Stafford,KS,10.1,Not significant
+20187,Stanton,KS,12.5,Not significant
+20189,Stevens,KS,12.8,Not significant
+20191,Sumner,KS,9.9,Not significant
+20193,Thomas,KS,9.0,Not significant
+20195,Trego,KS,8.7,Not significant
+20197,Wabaunsee,KS,8.9,Not significant
+20199,Wallace,KS,10.2,Not significant
+20201,Washington,KS,8.9,Not significant
+20203,Wichita,KS,11.4,Not significant
+20205,Wilson,KS,10.4,Not significant
+20207,Woodson,KS,9.8,Not significant
+20209,Wyandotte,KS,13.9,Not significant
+22001,Acadia,LA,14.3,Not significant
+22003,Allen,LA,14.3,Not significant
+22005,Ascension,LA,11.2,Not significant
+22007,Assumption,LA,13.4,Not significant
+22009,Avoyelles,LA,15.2,High-High
+22011,Beauregard,LA,11.8,Not significant
+22013,Bienville,LA,17.5,High-High
+22015,Bossier,LA,12.1,High-High
+22017,Caddo,LA,14.5,Not significant
+22019,Calcasieu,LA,12.5,Not significant
+22021,Caldwell,LA,14.2,High-High
+22023,Cameron,LA,10.6,Not significant
+22025,Catahoula,LA,15.0,High-High
+22027,Claiborne,LA,18.8,High-High
+22029,Concordia,LA,16.8,High-High
+22031,De Soto,LA,14.6,High-High
+22033,East Baton Rouge,LA,13.6,Not significant
+22035,East Carroll,LA,21.3,High-High
+22037,East Feliciana,LA,13.2,Not significant
+22039,Evangeline,LA,15.0,High-High
+22041,Franklin,LA,15.1,High-High
+22043,Grant,LA,12.7,Not significant
+22045,Iberia,LA,14.7,Not significant
+22047,Iberville,LA,14.4,Not significant
+22049,Jackson,LA,14.4,High-High
+22051,Jefferson,LA,13.6,Not significant
+22053,Jefferson Davis,LA,12.6,Not significant
+22055,Lafayette,LA,11.9,High-High
+22057,Lafourche,LA,12.7,Not significant
+22059,LaSalle,LA,12.4,High-High
+22061,Lincoln,LA,15.1,High-High
+22063,Livingston,LA,11.7,Not significant
+22065,Madison,LA,19.6,High-High
+22067,Morehouse,LA,16.8,High-High
+22069,Natchitoches,LA,14.8,High-High
+22071,Orleans,LA,14.4,Not significant
+22073,Ouachita,LA,13.9,High-High
+22075,Plaquemines,LA,12.4,Not significant
+22077,Pointe Coupee,LA,13.3,High-High
+22079,Rapides,LA,13.4,Not significant
+22081,Red River,LA,16.1,High-High
+22083,Richland,LA,15.0,High-High
+22085,Sabine,LA,14.3,High-High
+22087,St. Bernard,LA,14.3,Not significant
+22089,St. Charles,LA,11.3,Not significant
+22091,St. Helena,LA,16.2,High-High
+22093,St. James,LA,13.4,Not significant
+22095,St. John the Baptist,LA,14.9,Not significant
+22097,St. Landry,LA,15.7,Not significant
+22099,St. Martin,LA,13.1,Not significant
+22101,St. Mary,LA,14.7,Not significant
+22103,St. Tammany,LA,10.9,Low-High
+22105,Tangipahoa,LA,13.5,High-High
+22107,Tensas,LA,18.1,High-High
+22109,Terrebonne,LA,13.2,Not significant
+22111,Union,LA,14.3,High-High
+22113,Vermilion,LA,12.8,Not significant
+22115,Vernon,LA,12.6,Not significant
+22117,Washington,LA,14.9,Not significant
+22119,Webster,LA,15.7,High-High
+22121,West Baton Rouge,LA,12.6,Not significant
+22123,West Carroll,LA,12.9,High-High
+22125,West Feliciana,LA,12.8,High-High
+22127,Winn,LA,14.7,High-High
+23001,Androscoggin,ME,10.3,Low-Low
+23003,Aroostook,ME,10.7,Not significant
+23005,Cumberland,ME,7.4,Low-Low
+23007,Franklin,ME,8.8,Not significant
+23009,Hancock,ME,8.1,Not significant
+23011,Kennebec,ME,9.4,Low-Low
+23013,Knox,ME,8.0,Low-Low
+23015,Lincoln,ME,8.1,Low-Low
+23017,Oxford,ME,10.1,Not significant
+23019,Penobscot,ME,9.5,Not significant
+23021,Piscataquis,ME,9.6,Not significant
+23023,Sagadahoc,ME,8.0,Low-Low
+23025,Somerset,ME,10.4,Not significant
+23027,Waldo,ME,8.6,Not significant
+23029,Washington,ME,10.7,Not significant
+23031,York,ME,8.0,Low-Low
+24001,Allegany,MD,11.3,Not significant
+24003,Anne Arundel,MD,9.1,Not significant
+24005,Baltimore,MD,11.3,Not significant
+24009,Calvert,MD,9.1,Not significant
+24011,Caroline,MD,11.8,Not significant
+24013,Carroll,MD,8.5,Not significant
+24015,Cecil,MD,11.0,Not significant
+24017,Charles,MD,11.8,Not significant
+24019,Dorchester,MD,12.8,Not significant
+24021,Frederick,MD,9.4,Not significant
+24023,Garrett,MD,10.4,Not significant
+24025,Harford,MD,9.7,Not significant
+24027,Howard,MD,9.1,Not significant
+24029,Kent,MD,10.3,Not significant
+24031,Montgomery,MD,9.2,Not significant
+24033,Prince George's,MD,13.6,Not significant
+24035,Queen Anne's,MD,8.8,Not significant
+24037,St. Mary's,MD,10.3,Not significant
+24039,Somerset,MD,13.3,Not significant
+24041,Talbot,MD,9.2,Not significant
+24043,Washington,MD,11.4,Not significant
+24045,Wicomico,MD,11.5,Not significant
+24047,Worcester,MD,9.7,Not significant
+24510,Baltimore,MD,13.7,Not significant
+25001,Barnstable,MA,7.1,Low-Low
+25003,Berkshire,MA,8.2,Not significant
+25005,Bristol,MA,9.1,Low-Low
+25007,Dukes,MA,7.3,Low-Low
+25009,Essex,MA,8.7,Low-Low
+25011,Franklin,MA,8.1,Low-Low
+25013,Hampden,MA,10.5,Low-Low
+25015,Hampshire,MA,7.8,Not significant
+25017,Middlesex,MA,7.7,Not significant
+25019,Nantucket,MA,7.2,Low-Low
+25021,Norfolk,MA,7.7,Not significant
+25023,Plymouth,MA,8.2,Not significant
+25025,Suffolk,MA,10.1,Low-Low
+25027,Worcester,MA,9.0,Not significant
+26001,Alcona,MI,9.9,Not significant
+26003,Alger,MI,10.0,Not significant
+26005,Allegan,MI,9.4,Not significant
+26007,Alpena,MI,10.5,Not significant
+26009,Antrim,MI,8.8,Not significant
+26011,Arenac,MI,10.3,Not significant
+26013,Baraga,MI,11.6,Not significant
+26015,Barry,MI,8.9,Not significant
+26017,Bay,MI,9.9,Not significant
+26019,Benzie,MI,8.9,Not significant
+26021,Berrien,MI,10.7,Not significant
+26023,Branch,MI,10.9,Not significant
+26025,Calhoun,MI,11.2,Not significant
+26027,Cass,MI,10.0,Not significant
+26029,Charlevoix,MI,8.6,Not significant
+26031,Cheboygan,MI,10.2,Not significant
+26033,Chippewa,MI,11.2,Not significant
+26035,Clare,MI,11.1,Not significant
+26037,Clinton,MI,8.6,Not significant
+26039,Crawford,MI,10.4,Not significant
+26041,Delta,MI,10.0,Not significant
+26043,Dickinson,MI,9.3,Not significant
+26045,Eaton,MI,9.3,Not significant
+26047,Emmet,MI,8.5,Not significant
+26049,Genesee,MI,11.0,Not significant
+26051,Gladwin,MI,10.4,Not significant
+26053,Gogebic,MI,10.5,Not significant
+26055,Grand Traverse,MI,8.4,Not significant
+26057,Gratiot,MI,10.5,Not significant
+26059,Hillsdale,MI,10.6,Not significant
+26061,Houghton,MI,9.8,Not significant
+26063,Huron,MI,10.1,Not significant
+26065,Ingham,MI,10.6,Not significant
+26067,Ionia,MI,9.9,Not significant
+26069,Iosco,MI,10.7,Not significant
+26071,Iron,MI,10.2,Not significant
+26073,Isabella,MI,11.6,Not significant
+26075,Jackson,MI,10.4,Not significant
+26077,Kalamazoo,MI,9.4,Not significant
+26079,Kalkaska,MI,10.3,Not significant
+26081,Kent,MI,9.6,Not significant
+26083,Keweenaw,MI,8.5,Not significant
+26085,Lake,MI,12.5,Not significant
+26087,Lapeer,MI,9.3,Not significant
+26089,Leelanau,MI,7.9,Not significant
+26091,Lenawee,MI,10.0,Not significant
+26093,Livingston,MI,7.6,Not significant
+26095,Luce,MI,11.6,Not significant
+26097,Mackinac,MI,11.5,Not significant
+26099,Macomb,MI,9.6,Not significant
+26101,Manistee,MI,9.9,Not significant
+26103,Marquette,MI,9.4,Not significant
+26105,Mason,MI,10.1,Not significant
+26107,Mecosta,MI,10.4,Not significant
+26109,Menominee,MI,9.9,Not significant
+26111,Midland,MI,8.7,Not significant
+26113,Missaukee,MI,10.2,Not significant
+26115,Monroe,MI,9.8,Not significant
+26117,Montcalm,MI,10.6,Not significant
+26119,Montmorency,MI,10.5,Not significant
+26121,Muskegon,MI,10.7,Not significant
+26123,Newaygo,MI,10.3,Not significant
+26125,Oakland,MI,8.5,Not significant
+26127,Oceana,MI,10.6,Not significant
+26129,Ogemaw,MI,10.7,Not significant
+26131,Ontonagon,MI,10.1,Not significant
+26133,Osceola,MI,10.4,Not significant
+26135,Oscoda,MI,11.2,Not significant
+26137,Otsego,MI,9.4,Not significant
+26139,Ottawa,MI,8.5,Not significant
+26141,Presque Isle,MI,10.1,Not significant
+26143,Roscommon,MI,10.0,Not significant
+26145,Saginaw,MI,11.6,Not significant
+26147,St. Clair,MI,9.5,Not significant
+26149,St. Joseph,MI,10.5,Not significant
+26151,Sanilac,MI,10.3,Not significant
+26153,Schoolcraft,MI,10.8,Not significant
+26155,Shiawassee,MI,9.9,Not significant
+26157,Tuscola,MI,10.1,Not significant
+26159,Van Buren,MI,10.8,Not significant
+26161,Washtenaw,MI,8.6,Not significant
+26163,Wayne,MI,12.5,Not significant
+26165,Wexford,MI,10.3,Not significant
+27001,Aitkin,MN,9.7,Not significant
+27003,Anoka,MN,9.3,Low-Low
+27005,Becker,MN,8.9,Not significant
+27007,Beltrami,MN,10.2,Not significant
+27009,Benton,MN,9.3,Not significant
+27011,Big Stone,MN,9.3,Not significant
+27013,Blue Earth,MN,10.0,Not significant
+27015,Brown,MN,9.0,Not significant
+27017,Carlton,MN,9.7,Not significant
+27019,Carver,MN,7.3,Not significant
+27021,Cass,MN,10.0,Not significant
+27023,Chippewa,MN,10.1,Not significant
+27025,Chisago,MN,8.6,Not significant
+27027,Clay,MN,9.3,Not significant
+27029,Clearwater,MN,10.0,Not significant
+27031,Cook,MN,8.8,Not significant
+27033,Cottonwood,MN,10.2,Not significant
+27035,Crow Wing,MN,8.7,Not significant
+27037,Dakota,MN,8.4,Low-Low
+27039,Dodge,MN,8.3,Not significant
+27041,Douglas,MN,8.5,Not significant
+27043,Faribault,MN,9.7,Not significant
+27045,Fillmore,MN,9.0,Not significant
+27047,Freeborn,MN,9.9,Not significant
+27049,Goodhue,MN,8.5,Low-Low
+27051,Grant,MN,9.6,Not significant
+27053,Hennepin,MN,7.4,Not significant
+27055,Houston,MN,8.4,Not significant
+27057,Hubbard,MN,9.3,Not significant
+27059,Isanti,MN,8.8,Not significant
+27061,Itasca,MN,9.9,Not significant
+27063,Jackson,MN,8.9,Not significant
+27065,Kanabec,MN,9.8,Not significant
+27067,Kandiyohi,MN,10.0,Not significant
+27069,Kittson,MN,8.8,Not significant
+27071,Koochiching,MN,9.3,Not significant
+27073,Lac qui Parle,MN,8.7,Not significant
+27075,Lake,MN,8.7,Not significant
+27077,Lake of the Woods,MN,8.9,Not significant
+27079,Le Sueur,MN,8.7,Not significant
+27081,Lincoln,MN,8.9,Not significant
+27083,Lyon,MN,9.5,Not significant
+27085,McLeod,MN,9.2,Low-Low
+27087,Mahnomen,MN,14.0,Not significant
+27089,Marshall,MN,9.1,Not significant
+27091,Martin,MN,9.7,Not significant
+27093,Meeker,MN,9.4,Not significant
+27095,Mille Lacs,MN,9.7,Not significant
+27097,Morrison,MN,9.3,Not significant
+27099,Mower,MN,10.1,Not significant
+27101,Murray,MN,9.1,Not significant
+27103,Nicollet,MN,8.8,Not significant
+27105,Nobles,MN,11.7,Not significant
+27107,Norman,MN,9.6,Not significant
+27109,Olmsted,MN,8.4,Low-Low
+27111,Otter Tail,MN,8.7,Not significant
+27113,Pennington,MN,9.3,Not significant
+27115,Pine,MN,10.1,Not significant
+27117,Pipestone,MN,10.0,Not significant
+27119,Polk,MN,9.2,Not significant
+27121,Pope,MN,8.9,Not significant
+27123,Ramsey,MN,9.8,Low-Low
+27125,Red Lake,MN,9.1,Not significant
+27127,Redwood,MN,10.0,Not significant
+27129,Renville,MN,10.2,Not significant
+27131,Rice,MN,9.4,Low-Low
+27133,Rock,MN,9.2,Not significant
+27135,Roseau,MN,9.2,Not significant
+27137,St. Louis,MN,9.4,Not significant
+27139,Scott,MN,8.5,Not significant
+27141,Sherburne,MN,8.3,Not significant
+27143,Sibley,MN,9.2,Not significant
+27145,Stearns,MN,9.4,Not significant
+27147,Steele,MN,9.0,Low-Low
+27149,Stevens,MN,9.6,Not significant
+27151,Swift,MN,10.1,Not significant
+27153,Todd,MN,9.9,Not significant
+27155,Traverse,MN,9.7,Not significant
+27157,Wabasha,MN,8.5,Not significant
+27159,Wadena,MN,10.1,Not significant
+27161,Waseca,MN,9.5,Not significant
+27163,Washington,MN,8.7,Not significant
+27165,Watonwan,MN,10.4,Not significant
+27167,Wilkin,MN,9.6,Not significant
+27169,Winona,MN,9.1,Not significant
+27171,Wright,MN,8.2,Not significant
+27173,Yellow Medicine,MN,9.7,Not significant
+28001,Adams,MS,16.8,High-High
+28003,Alcorn,MS,12.4,Not significant
+28005,Amite,MS,15.1,High-High
+28007,Attala,MS,13.9,High-High
+28009,Benton,MS,14.0,Not significant
+28011,Bolivar,MS,17.9,High-High
+28013,Calhoun,MS,14.6,High-High
+28015,Carroll,MS,14.3,High-High
+28017,Chickasaw,MS,15.7,Not significant
+28019,Choctaw,MS,12.9,High-High
+28021,Claiborne,MS,19.6,High-High
+28023,Clarke,MS,14.0,High-High
+28025,Clay,MS,16.0,Not significant
+28027,Coahoma,MS,19.5,High-High
+28029,Copiah,MS,15.3,High-High
+28031,Covington,MS,13.3,Not significant
+28033,DeSoto,MS,11.4,High-High
+28035,Forrest,MS,13.5,Not significant
+28037,Franklin,MS,14.6,High-High
+28039,George,MS,11.7,Not significant
+28041,Greene,MS,13.1,Not significant
+28043,Grenada,MS,14.7,High-High
+28045,Hancock,MS,10.8,Not significant
+28047,Harrison,MS,12.3,Not significant
+28049,Hinds,MS,15.3,High-High
+28051,Holmes,MS,21.0,High-High
+28053,Humphreys,MS,20.6,High-High
+28055,Issaquena,MS,17.8,High-High
+28057,Itawamba,MS,10.8,Not significant
+28059,Jackson,MS,12.8,Not significant
+28061,Jasper,MS,15.2,High-High
+28063,Jefferson,MS,19.8,High-High
+28065,Jefferson Davis,MS,16.8,Not significant
+28067,Jones,MS,13.6,High-High
+28069,Kemper,MS,15.8,High-High
+28071,Lafayette,MS,11.8,High-High
+28073,Lamar,MS,11.2,High-High
+28075,Lauderdale,MS,14.1,High-High
+28077,Lawrence,MS,15.2,High-High
+28079,Leake,MS,14.5,High-High
+28081,Lee,MS,12.3,Not significant
+28083,Leflore,MS,19.0,High-High
+28085,Lincoln,MS,13.1,High-High
+28087,Lowndes,MS,13.6,High-High
+28089,Madison,MS,10.8,Low-High
+28091,Marion,MS,14.4,High-High
+28093,Marshall,MS,15.7,Not significant
+28095,Monroe,MS,13.5,High-High
+28097,Montgomery,MS,15.3,High-High
+28099,Neshoba,MS,14.5,High-High
+28101,Newton,MS,13.7,High-High
+28103,Noxubee,MS,18.0,High-High
+28105,Oktibbeha,MS,13.9,High-High
+28107,Panola,MS,15.6,High-High
+28109,Pearl River,MS,11.8,Not significant
+28111,Perry,MS,13.4,Not significant
+28113,Pike,MS,16.3,High-High
+28115,Pontotoc,MS,12.2,Not significant
+28117,Prentiss,MS,12.3,Not significant
+28119,Quitman,MS,19.5,High-High
+28121,Rankin,MS,10.7,Low-High
+28123,Scott,MS,15.8,Not significant
+28125,Sharkey,MS,19.6,High-High
+28127,Simpson,MS,13.2,High-High
+28129,Smith,MS,13.5,Not significant
+28131,Stone,MS,12.1,Not significant
+28133,Sunflower,MS,18.3,High-High
+28135,Tallahatchie,MS,17.0,High-High
+28137,Tate,MS,12.5,High-High
+28139,Tippah,MS,13.1,High-High
+28141,Tishomingo,MS,11.9,Not significant
+28143,Tunica,MS,19.9,High-High
+28145,Union,MS,12.3,Not significant
+28147,Walthall,MS,14.4,High-High
+28149,Warren,MS,13.5,High-High
+28151,Washington,MS,17.6,High-High
+28153,Wayne,MS,15.0,High-High
+28155,Webster,MS,11.3,High-High
+28157,Wilkinson,MS,17.6,High-High
+28159,Winston,MS,15.7,High-High
+28161,Yalobusha,MS,15.0,High-High
+28163,Yazoo,MS,17.9,High-High
+29001,Adair,MO,10.9,Not significant
+29003,Andrew,MO,9.2,Not significant
+29005,Atchison,MO,10.9,Not significant
+29007,Audrain,MO,11.6,Not significant
+29009,Barry,MO,11.6,Not significant
+29011,Barton,MO,12.0,Not significant
+29013,Bates,MO,11.1,Not significant
+29015,Benton,MO,11.0,Not significant
+29017,Bollinger,MO,10.8,Not significant
+29019,Boone,MO,10.1,Not significant
+29021,Buchanan,MO,11.4,Not significant
+29023,Butler,MO,12.6,Not significant
+29025,Caldwell,MO,10.3,Not significant
+29027,Callaway,MO,10.2,Not significant
+29029,Camden,MO,9.9,Not significant
+29031,Cape Girardeau,MO,10.2,Not significant
+29033,Carroll,MO,10.6,Not significant
+29035,Carter,MO,12.2,Not significant
+29037,Cass,MO,9.5,Not significant
+29039,Cedar,MO,11.7,Not significant
+29041,Chariton,MO,10.4,Not significant
+29043,Christian,MO,9.1,Not significant
+29045,Clark,MO,11.3,Not significant
+29047,Clay,MO,9.7,Not significant
+29049,Clinton,MO,9.6,Not significant
+29051,Cole,MO,9.4,Not significant
+29053,Cooper,MO,10.0,Not significant
+29055,Crawford,MO,11.0,Not significant
+29057,Dade,MO,11.8,Not significant
+29059,Dallas,MO,11.7,Not significant
+29061,Daviess,MO,11.0,Not significant
+29063,DeKalb,MO,10.1,Not significant
+29065,Dent,MO,11.1,Not significant
+29067,Douglas,MO,11.3,Not significant
+29069,Dunklin,MO,13.1,Not significant
+29071,Franklin,MO,9.7,Not significant
+29073,Gasconade,MO,10.0,Not significant
+29075,Gentry,MO,10.6,Not significant
+29077,Greene,MO,10.2,Not significant
+29079,Grundy,MO,11.2,Not significant
+29081,Harrison,MO,11.3,Not significant
+29083,Henry,MO,11.0,Not significant
+29085,Hickory,MO,12.9,Not significant
+29087,Holt,MO,10.3,Not significant
+29089,Howard,MO,10.1,Not significant
+29091,Howell,MO,12.0,Not significant
+29093,Iron,MO,11.5,Not significant
+29095,Jackson,MO,11.0,Not significant
+29097,Jasper,MO,11.5,Not significant
+29099,Jefferson,MO,9.4,Not significant
+29101,Johnson,MO,10.3,Not significant
+29103,Knox,MO,11.6,Not significant
+29105,Laclede,MO,11.5,Not significant
+29107,Lafayette,MO,9.5,Not significant
+29109,Lawrence,MO,11.5,Not significant
+29111,Lewis,MO,10.9,Not significant
+29113,Lincoln,MO,9.9,Not significant
+29115,Linn,MO,10.5,Not significant
+29117,Livingston,MO,10.5,Not significant
+29119,McDonald,MO,13.5,Not significant
+29121,Macon,MO,9.9,Not significant
+29123,Madison,MO,10.6,Not significant
+29125,Maries,MO,10.3,Not significant
+29127,Marion,MO,10.6,Not significant
+29129,Mercer,MO,11.8,Not significant
+29131,Miller,MO,10.6,Not significant
+29133,Mississippi,MO,14.1,Not significant
+29135,Moniteau,MO,10.2,Not significant
+29137,Monroe,MO,11.0,Not significant
+29139,Montgomery,MO,10.9,Not significant
+29141,Morgan,MO,11.6,Not significant
+29143,New Madrid,MO,12.7,High-High
+29145,Newton,MO,11.1,Not significant
+29147,Nodaway,MO,10.4,Not significant
+29149,Oregon,MO,12.5,Not significant
+29151,Osage,MO,9.2,Not significant
+29153,Ozark,MO,12.5,Not significant
+29155,Pemiscot,MO,14.9,Not significant
+29157,Perry,MO,9.9,Not significant
+29159,Pettis,MO,10.8,Not significant
+29161,Phelps,MO,10.9,Not significant
+29163,Pike,MO,11.3,Not significant
+29165,Platte,MO,8.8,Not significant
+29167,Polk,MO,11.2,Not significant
+29169,Pulaski,MO,10.9,Not significant
+29171,Putnam,MO,10.2,Not significant
+29173,Ralls,MO,10.4,Not significant
+29175,Randolph,MO,11.0,Not significant
+29177,Ray,MO,10.6,Not significant
+29179,Reynolds,MO,11.8,Not significant
+29181,Ripley,MO,12.5,Not significant
+29183,St. Charles,MO,8.8,Not significant
+29185,St. Clair,MO,11.8,Not significant
+29186,Ste. Genevieve,MO,9.8,Not significant
+29187,St. Francois,MO,11.4,Not significant
+29189,St. Louis,MO,9.6,Not significant
+29195,Saline,MO,11.2,Not significant
+29197,Schuyler,MO,9.8,Not significant
+29199,Scotland,MO,10.4,Not significant
+29201,Scott,MO,11.1,Not significant
+29203,Shannon,MO,11.2,Not significant
+29205,Shelby,MO,11.5,Not significant
+29207,Stoddard,MO,11.3,Not significant
+29209,Stone,MO,10.3,Not significant
+29211,Sullivan,MO,11.9,Not significant
+29213,Taney,MO,10.6,Not significant
+29215,Texas,MO,12.7,Not significant
+29217,Vernon,MO,11.5,Not significant
+29219,Warren,MO,10.0,Not significant
+29221,Washington,MO,12.2,Not significant
+29223,Wayne,MO,12.6,Not significant
+29225,Webster,MO,10.6,Not significant
+29227,Worth,MO,11.2,Not significant
+29229,Wright,MO,12.5,Not significant
+29510,St. Louis,MO,12.7,Not significant
+30001,Beaverhead,MT,8.4,Low-Low
+30003,Big Horn,MT,13.8,High-Low
+30005,Blaine,MT,12.3,Not significant
+30007,Broadwater,MT,7.8,Low-Low
+30009,Carbon,MT,8.2,Not significant
+30011,Carter,MT,8.5,Low-Low
+30013,Cascade,MT,8.8,Not significant
+30015,Chouteau,MT,9.5,Not significant
+30017,Custer,MT,8.5,Not significant
+30019,Daniels,MT,8.2,Not significant
+30021,Dawson,MT,8.2,Not significant
+30023,Deer Lodge,MT,9.5,Low-Low
+30025,Fallon,MT,8.3,Not significant
+30027,Fergus,MT,8.4,Not significant
+30029,Flathead,MT,7.4,Not significant
+30031,Gallatin,MT,7.2,Low-Low
+30033,Garfield,MT,8.5,Not significant
+30035,Glacier,MT,14.5,Not significant
+30037,Golden Valley,MT,9.5,Low-Low
+30039,Granite,MT,8.4,Low-Low
+30041,Hill,MT,10.9,Not significant
+30043,Jefferson,MT,7.6,Low-Low
+30045,Judith Basin,MT,9.0,Low-Low
+30047,Lake,MT,9.3,Not significant
+30049,Lewis and Clark,MT,7.5,Low-Low
+30051,Liberty,MT,9.9,Not significant
+30053,Lincoln,MT,9.4,Not significant
+30055,McCone,MT,7.7,Not significant
+30057,Madison,MT,7.3,Not significant
+30059,Meagher,MT,8.3,Low-Low
+30061,Mineral,MT,8.8,Low-Low
+30063,Missoula,MT,7.9,Low-Low
+30065,Musselshell,MT,9.0,Low-Low
+30067,Park,MT,7.9,Low-Low
+30069,Petroleum,MT,8.2,Low-Low
+30071,Phillips,MT,8.8,Not significant
+30073,Pondera,MT,10.5,Not significant
+30075,Powder River,MT,8.0,Not significant
+30077,Powell,MT,9.2,Low-Low
+30079,Prairie,MT,10.2,Low-Low
+30081,Ravalli,MT,7.3,Not significant
+30083,Richland,MT,7.7,Not significant
+30085,Roosevelt,MT,13.5,High-Low
+30087,Rosebud,MT,11.5,Not significant
+30089,Sanders,MT,9.0,Not significant
+30091,Sheridan,MT,8.4,Not significant
+30093,Silver Bow,MT,8.7,Not significant
+30095,Stillwater,MT,7.7,Low-Low
+30097,Sweet Grass,MT,7.7,Low-Low
+30099,Teton,MT,8.3,Not significant
+30101,Toole,MT,10.3,Not significant
+30103,Treasure,MT,8.3,Not significant
+30105,Valley,MT,8.6,Not significant
+30107,Wheatland,MT,9.6,Not significant
+30109,Wibaux,MT,8.6,Not significant
+30111,Yellowstone,MT,8.2,Not significant
+31001,Adams,NE,9.9,Not significant
+31003,Antelope,NE,9.6,Not significant
+31005,Arthur,NE,9.3,Not significant
+31007,Banner,NE,9.0,Not significant
+31009,Blaine,NE,9.4,Not significant
+31011,Boone,NE,9.4,Not significant
+31013,Box Butte,NE,10.4,Not significant
+31015,Boyd,NE,10.0,Not significant
+31017,Brown,NE,9.9,Not significant
+31019,Buffalo,NE,9.1,Not significant
+31021,Burt,NE,9.7,Not significant
+31023,Butler,NE,8.8,Not significant
+31025,Cass,NE,8.6,Not significant
+31027,Cedar,NE,8.4,Not significant
+31029,Chase,NE,9.7,Not significant
+31031,Cherry,NE,10.1,Not significant
+31033,Cheyenne,NE,9.9,Not significant
+31035,Clay,NE,9.3,Not significant
+31037,Colfax,NE,11.9,Not significant
+31039,Cuming,NE,9.5,Not significant
+31041,Custer,NE,9.3,Not significant
+31043,Dakota,NE,11.9,Not significant
+31045,Dawes,NE,9.6,Not significant
+31047,Dawson,NE,11.9,Not significant
+31049,Deuel,NE,9.7,Not significant
+31051,Dixon,NE,10.1,Not significant
+31053,Dodge,NE,10.0,Not significant
+31055,Douglas,NE,9.3,Low-Low
+31057,Dundy,NE,9.9,Not significant
+31059,Fillmore,NE,9.2,Not significant
+31061,Franklin,NE,10.1,Not significant
+31063,Frontier,NE,9.0,Not significant
+31065,Furnas,NE,9.9,Not significant
+31067,Gage,NE,9.7,Not significant
+31069,Garden,NE,10.5,Not significant
+31071,Garfield,NE,8.6,Not significant
+31073,Gosper,NE,9.0,Not significant
+31075,Grant,NE,8.8,Not significant
+31077,Greeley,NE,9.3,Not significant
+31079,Hall,NE,10.7,Not significant
+31081,Hamilton,NE,8.3,Not significant
+31083,Harlan,NE,9.0,Not significant
+31085,Hayes,NE,9.9,Not significant
+31087,Hitchcock,NE,9.7,Not significant
+31089,Holt,NE,9.6,Not significant
+31091,Hooker,NE,9.4,Not significant
+31093,Howard,NE,8.7,Not significant
+31095,Jefferson,NE,9.8,Not significant
+31097,Johnson,NE,10.1,Not significant
+31099,Kearney,NE,8.5,Not significant
+31101,Keith,NE,9.3,Not significant
+31103,Keya Paha,NE,9.7,Not significant
+31105,Kimball,NE,10.9,Not significant
+31107,Knox,NE,10.3,Not significant
+31109,Lancaster,NE,9.4,Not significant
+31111,Lincoln,NE,10.2,Not significant
+31113,Logan,NE,8.4,Not significant
+31115,Loup,NE,8.9,Not significant
+31117,McPherson,NE,9.2,Not significant
+31119,Madison,NE,10.2,Not significant
+31121,Merrick,NE,9.2,Not significant
+31123,Morrill,NE,10.4,Not significant
+31125,Nance,NE,9.8,Not significant
+31127,Nemaha,NE,9.9,Not significant
+31129,Nuckolls,NE,9.0,Not significant
+31131,Otoe,NE,9.4,Not significant
+31133,Pawnee,NE,9.9,Not significant
+31135,Perkins,NE,9.0,Not significant
+31137,Phelps,NE,9.4,Not significant
+31139,Pierce,NE,8.6,Not significant
+31141,Platte,NE,10.0,Not significant
+31143,Polk,NE,8.9,Not significant
+31145,Red Willow,NE,9.6,Not significant
+31147,Richardson,NE,10.2,Not significant
+31149,Rock,NE,8.8,Not significant
+31151,Saline,NE,10.5,Not significant
+31153,Sarpy,NE,8.9,Not significant
+31155,Saunders,NE,8.4,Not significant
+31157,Scotts Bluff,NE,10.5,Not significant
+31159,Seward,NE,8.3,Not significant
+31161,Sheridan,NE,10.0,Not significant
+31163,Sherman,NE,9.7,Not significant
+31165,Sioux,NE,11.2,Not significant
+31167,Stanton,NE,8.9,Not significant
+31169,Thayer,NE,9.7,Not significant
+31171,Thomas,NE,8.3,Not significant
+31173,Thurston,NE,13.1,Not significant
+31175,Valley,NE,9.5,Not significant
+31177,Washington,NE,8.5,Not significant
+31179,Wayne,NE,10.0,Not significant
+31181,Webster,NE,9.8,Not significant
+31183,Wheeler,NE,8.9,Not significant
+31185,York,NE,9.3,Not significant
+32001,Churchill,NV,9.8,Not significant
+32003,Clark,NV,11.1,Not significant
+32005,Douglas,NV,8.1,Low-Low
+32007,Elko,NV,10.4,Not significant
+32009,Esmeralda,NV,12.1,Not significant
+32011,Eureka,NV,12.3,Not significant
+32013,Humboldt,NV,10.1,Not significant
+32015,Lander,NV,11.1,Not significant
+32017,Lincoln,NV,8.8,Not significant
+32019,Lyon,NV,9.8,Not significant
+32021,Mineral,NV,12.8,Not significant
+32023,Nye,NV,10.9,Not significant
+32027,Pershing,NV,10.3,Not significant
+32029,Storey,NV,8.2,Not significant
+32031,Washoe,NV,8.8,Not significant
+32033,White Pine,NV,10.2,Not significant
+32510,Carson City,NV,9.9,Low-Low
+33001,Belknap,NH,7.7,Low-Low
+33003,Carroll,NH,7.0,Not significant
+33005,Cheshire,NH,7.5,Low-Low
+33007,Coos,NH,9.4,Low-Low
+33009,Grafton,NH,7.5,Low-Low
+33011,Hillsborough,NH,7.9,Not significant
+33013,Merrimack,NH,7.4,Low-Low
+33015,Rockingham,NH,7.1,Low-Low
+33017,Strafford,NH,7.8,Low-Low
+33019,Sullivan,NH,8.4,Low-Low
+34001,Atlantic,NJ,10.3,Not significant
+34003,Bergen,NJ,8.0,Not significant
+34005,Burlington,NJ,8.7,Not significant
+34007,Camden,NJ,9.9,Not significant
+34009,Cape May,NJ,8.0,Not significant
+34011,Cumberland,NJ,12.1,Not significant
+34013,Essex,NJ,11.0,Not significant
+34015,Gloucester,NJ,8.9,Not significant
+34017,Hudson,NJ,10.8,Not significant
+34019,Hunterdon,NJ,7.0,Not significant
+34021,Mercer,NJ,9.8,Not significant
+34023,Middlesex,NJ,10.3,Not significant
+34025,Monmouth,NJ,7.8,Not significant
+34027,Morris,NJ,7.4,Not significant
+34029,Ocean,NJ,8.8,Not significant
+34031,Passaic,NJ,11.2,Not significant
+34033,Salem,NJ,9.7,Not significant
+34035,Somerset,NJ,8.5,Not significant
+34037,Sussex,NJ,7.6,Not significant
+34039,Union,NJ,10.2,Not significant
+34041,Warren,NJ,8.0,Not significant
+35001,Bernalillo,NM,10.2,Not significant
+35003,Catron,NM,10.6,Not significant
+35005,Chaves,NM,12.9,Not significant
+35006,Cibola,NM,14.6,Not significant
+35007,Colfax,NM,11.4,Not significant
+35009,Curry,NM,12.4,Not significant
+35011,De Baca,NM,10.9,Not significant
+35013,DoÃ±a Ana,NM,13.1,High-High
+35015,Eddy,NM,10.7,Low-High
+35017,Grant,NM,11.4,Not significant
+35019,Guadalupe,NM,14.3,Not significant
+35021,Harding,NM,12.4,Not significant
+35023,Hidalgo,NM,12.6,Not significant
+35025,Lea,NM,12.1,Not significant
+35027,Lincoln,NM,9.9,Not significant
+35028,Los Alamos,NM,6.7,Not significant
+35029,Luna,NM,15.0,Not significant
+35031,McKinley,NM,17.9,Not significant
+35033,Mora,NM,12.7,Not significant
+35035,Otero,NM,11.8,Not significant
+35037,Quay,NM,12.7,Not significant
+35039,Rio Arriba,NM,13.7,Not significant
+35041,Roosevelt,NM,11.7,Not significant
+35043,Sandoval,NM,9.7,Not significant
+35045,San Juan,NM,12.8,Not significant
+35047,San Miguel,NM,13.3,Not significant
+35049,Santa Fe,NM,9.3,Not significant
+35051,Sierra,NM,11.9,Not significant
+35053,Socorro,NM,13.2,Not significant
+35055,Taos,NM,10.7,Not significant
+35057,Torrance,NM,13.0,Not significant
+35059,Union,NM,11.8,Not significant
+35061,Valencia,NM,12.4,Not significant
+36001,Albany,NY,8.4,Low-Low
+36003,Allegany,NY,9.5,Not significant
+36005,Bronx,NY,14.8,Not significant
+36007,Broome,NY,9.5,Low-Low
+36009,Cattaraugus,NY,9.6,Not significant
+36011,Cayuga,NY,9.3,Low-Low
+36013,Chautauqua,NY,10.0,Not significant
+36015,Chemung,NY,9.3,Not significant
+36017,Chenango,NY,9.3,Not significant
+36019,Clinton,NY,9.1,Low-Low
+36021,Columbia,NY,8.5,Low-Low
+36023,Cortland,NY,8.6,Not significant
+36025,Delaware,NY,9.2,Not significant
+36027,Dutchess,NY,8.3,Not significant
+36029,Erie,NY,9.1,Low-Low
+36031,Essex,NY,8.5,Low-Low
+36033,Franklin,NY,10.0,Low-Low
+36035,Fulton,NY,9.5,Not significant
+36037,Genesee,NY,8.5,Not significant
+36039,Greene,NY,8.9,Low-Low
+36041,Hamilton,NY,8.5,Low-Low
+36043,Herkimer,NY,8.8,Not significant
+36045,Jefferson,NY,9.7,Not significant
+36047,Kings,NY,11.1,Not significant
+36049,Lewis,NY,9.2,Not significant
+36051,Livingston,NY,8.5,Not significant
+36053,Madison,NY,8.3,Not significant
+36055,Monroe,NY,9.6,Not significant
+36057,Montgomery,NY,9.5,Not significant
+36059,Nassau,NY,8.3,Not significant
+36061,New York,NY,8.4,Not significant
+36063,Niagara,NY,8.9,Not significant
+36065,Oneida,NY,9.5,Not significant
+36067,Onondaga,NY,9.3,Low-Low
+36069,Ontario,NY,8.1,Not significant
+36071,Orange,NY,10.1,Not significant
+36073,Orleans,NY,9.3,Not significant
+36075,Oswego,NY,9.4,Not significant
+36077,Otsego,NY,9.0,Not significant
+36079,Putnam,NY,7.7,Not significant
+36081,Queens,NY,12.2,Not significant
+36083,Rensselaer,NY,8.5,Low-Low
+36085,Richmond,NY,10.1,Not significant
+36087,Rockland,NY,9.9,Not significant
+36089,St. Lawrence,NY,10.2,Not significant
+36091,Saratoga,NY,7.6,Not significant
+36093,Schenectady,NY,8.9,Low-Low
+36095,Schoharie,NY,8.7,Not significant
+36097,Schuyler,NY,9.1,Not significant
+36099,Seneca,NY,9.1,Low-Low
+36101,Steuben,NY,9.0,Not significant
+36103,Suffolk,NY,8.3,Not significant
+36105,Sullivan,NY,10.0,Not significant
+36107,Tioga,NY,8.6,Not significant
+36109,Tompkins,NY,8.2,Not significant
+36111,Ulster,NY,8.8,Not significant
+36113,Warren,NY,8.3,Not significant
+36115,Washington,NY,8.6,Low-Low
+36117,Wayne,NY,8.6,Not significant
+36119,Westchester,NY,8.8,Not significant
+36121,Wyoming,NY,9.0,Not significant
+36123,Yates,NY,8.9,Not significant
+37001,Alamance,NC,10.7,Not significant
+37003,Alexander,NC,10.1,Not significant
+37005,Alleghany,NC,11.2,Not significant
+37007,Anson,NC,14.6,Not significant
+37009,Ashe,NC,9.9,Not significant
+37011,Avery,NC,10.2,Not significant
+37013,Beaufort,NC,11.4,Not significant
+37015,Bertie,NC,14.9,Not significant
+37017,Bladen,NC,12.7,Not significant
+37019,Brunswick,NC,8.9,Not significant
+37021,Buncombe,NC,8.9,Not significant
+37023,Burke,NC,10.9,Not significant
+37025,Cabarrus,NC,9.9,Not significant
+37027,Caldwell,NC,10.3,Not significant
+37029,Camden,NC,8.8,Not significant
+37031,Carteret,NC,8.7,Not significant
+37033,Caswell,NC,12.0,Not significant
+37035,Catawba,NC,10.1,Not significant
+37037,Chatham,NC,9.4,Not significant
+37039,Cherokee,NC,10.1,Not significant
+37041,Chowan,NC,12.5,Not significant
+37043,Clay,NC,9.3,Not significant
+37045,Cleveland,NC,11.2,Not significant
+37047,Columbus,NC,12.8,Not significant
+37049,Craven,NC,10.5,Not significant
+37051,Cumberland,NC,12.6,Not significant
+37053,Currituck,NC,8.6,Not significant
+37055,Dare,NC,8.1,Not significant
+37057,Davidson,NC,10.3,Not significant
+37059,Davie,NC,9.2,Not significant
+37061,Duplin,NC,12.7,Not significant
+37063,Durham,NC,10.4,Not significant
+37065,Edgecombe,NC,14.3,High-High
+37067,Forsyth,NC,11.0,Not significant
+37069,Franklin,NC,10.7,Not significant
+37071,Gaston,NC,10.7,Not significant
+37073,Gates,NC,11.7,Not significant
+37075,Graham,NC,9.8,Not significant
+37077,Granville,NC,11.3,Not significant
+37079,Greene,NC,14.3,Not significant
+37081,Guilford,NC,11.2,Not significant
+37083,Halifax,NC,15.2,Not significant
+37085,Harnett,NC,11.1,Not significant
+37087,Haywood,NC,9.2,Not significant
+37089,Henderson,NC,9.1,Not significant
+37091,Hertford,NC,15.2,Not significant
+37093,Hoke,NC,13.2,High-High
+37095,Hyde,NC,13.3,Not significant
+37097,Iredell,NC,9.0,Not significant
+37099,Jackson,NC,10.9,Not significant
+37101,Johnston,NC,10.5,Not significant
+37103,Jones,NC,12.7,Not significant
+37105,Lee,NC,11.7,Not significant
+37107,Lenoir,NC,14.1,Not significant
+37109,Lincoln,NC,9.1,Not significant
+37111,McDowell,NC,10.3,Not significant
+37113,Macon,NC,10.0,Not significant
+37115,Madison,NC,9.1,Not significant
+37117,Martin,NC,13.1,Not significant
+37119,Mecklenburg,NC,10.1,Not significant
+37121,Mitchell,NC,9.4,Not significant
+37123,Montgomery,NC,11.8,Not significant
+37125,Moore,NC,8.9,Not significant
+37127,Nash,NC,12.3,High-High
+37129,New Hanover,NC,9.2,Not significant
+37131,Northampton,NC,14.2,High-High
+37133,Onslow,NC,10.7,Not significant
+37135,Orange,NC,9.0,Not significant
+37137,Pamlico,NC,10.4,Not significant
+37139,Pasquotank,NC,11.3,Not significant
+37141,Pender,NC,9.7,Not significant
+37143,Perquimans,NC,10.7,Not significant
+37145,Person,NC,11.6,Not significant
+37147,Pitt,NC,12.0,Not significant
+37149,Polk,NC,9.4,Not significant
+37151,Randolph,NC,10.9,Not significant
+37153,Richmond,NC,13.8,Not significant
+37155,Robeson,NC,16.4,Not significant
+37157,Rockingham,NC,11.3,Not significant
+37159,Rowan,NC,10.8,Not significant
+37161,Rutherford,NC,11.1,Not significant
+37163,Sampson,NC,13.0,Not significant
+37165,Scotland,NC,15.2,High-High
+37167,Stanly,NC,10.5,Not significant
+37169,Stokes,NC,9.9,Not significant
+37171,Surry,NC,10.8,Not significant
+37173,Swain,NC,12.5,Not significant
+37175,Transylvania,NC,8.9,Not significant
+37177,Tyrrell,NC,13.3,Not significant
+37179,Union,NC,9.3,Not significant
+37181,Vance,NC,13.9,Not significant
+37183,Wake,NC,9.0,Not significant
+37185,Warren,NC,14.8,Not significant
+37187,Washington,NC,14.8,Not significant
+37189,Watauga,NC,10.5,Not significant
+37191,Wayne,NC,12.5,Not significant
+37193,Wilkes,NC,10.7,Not significant
+37195,Wilson,NC,14.0,Not significant
+37197,Yadkin,NC,10.4,Not significant
+37199,Yancey,NC,10.0,Not significant
+38001,Adams,ND,9.8,Not significant
+38003,Barnes,ND,9.0,Not significant
+38005,Benson,ND,13.4,Not significant
+38007,Billings,ND,9.2,Not significant
+38009,Bottineau,ND,8.7,Not significant
+38011,Bowman,ND,8.5,Not significant
+38013,Burke,ND,8.2,Not significant
+38015,Burleigh,ND,8.1,Not significant
+38017,Cass,ND,8.5,Not significant
+38019,Cavalier,ND,8.2,Not significant
+38021,Dickey,ND,9.2,Not significant
+38023,Divide,ND,9.0,Not significant
+38025,Dunn,ND,9.4,Not significant
+38027,Eddy,ND,10.2,Not significant
+38029,Emmons,ND,9.2,Not significant
+38031,Foster,ND,8.7,Not significant
+38033,Golden Valley,ND,9.8,Not significant
+38035,Grand Forks,ND,9.8,Not significant
+38037,Grant,ND,10.3,Not significant
+38039,Griggs,ND,8.3,Not significant
+38041,Hettinger,ND,8.9,Not significant
+38043,Kidder,ND,9.1,Not significant
+38045,LaMoure,ND,8.8,Not significant
+38047,Logan,ND,9.5,Not significant
+38049,McHenry,ND,8.9,Not significant
+38051,McIntosh,ND,9.8,Not significant
+38053,McKenzie,ND,9.9,Not significant
+38055,McLean,ND,8.6,Not significant
+38057,Mercer,ND,9.1,Not significant
+38059,Morton,ND,8.3,Not significant
+38061,Mountrail,ND,11.6,Not significant
+38063,Nelson,ND,8.6,Not significant
+38065,Oliver,ND,8.3,Low-Low
+38067,Pembina,ND,9.3,Not significant
+38069,Pierce,ND,9.0,Not significant
+38071,Ramsey,ND,9.8,Not significant
+38073,Ransom,ND,9.4,Not significant
+38075,Renville,ND,8.5,Not significant
+38077,Richland,ND,9.0,Not significant
+38079,Rolette,ND,16.5,Not significant
+38081,Sargent,ND,9.0,Not significant
+38083,Sheridan,ND,9.0,Not significant
+38085,Sioux,ND,20.1,Not significant
+38087,Slope,ND,9.4,Not significant
+38089,Stark,ND,8.9,Not significant
+38091,Steele,ND,9.0,Not significant
+38093,Stutsman,ND,9.0,Not significant
+38095,Towner,ND,10.4,Not significant
+38097,Traill,ND,8.5,Not significant
+38099,Walsh,ND,9.4,Not significant
+38101,Ward,ND,8.8,Not significant
+38103,Wells,ND,9.4,Not significant
+38105,Williams,ND,9.4,Not significant
+39001,Adams,OH,12.7,Not significant
+39003,Allen,OH,12.2,Not significant
+39005,Ashland,OH,11.2,Not significant
+39007,Ashtabula,OH,13.0,Not significant
+39009,Athens,OH,12.6,Not significant
+39011,Auglaize,OH,9.8,Not significant
+39013,Belmont,OH,11.5,Not significant
+39015,Brown,OH,11.6,Not significant
+39017,Butler,OH,11.3,Not significant
+39019,Carroll,OH,11.2,Not significant
+39021,Champaign,OH,10.2,Not significant
+39023,Clark,OH,12.2,Not significant
+39025,Clermont,OH,10.4,Not significant
+39027,Clinton,OH,11.2,Not significant
+39029,Columbiana,OH,11.8,Not significant
+39031,Coshocton,OH,12.2,Not significant
+39033,Crawford,OH,11.5,Not significant
+39035,Cuyahoga,OH,11.3,Not significant
+39037,Darke,OH,11.3,Not significant
+39039,Defiance,OH,10.9,Not significant
+39041,Delaware,OH,8.7,Not significant
+39043,Erie,OH,11.0,Not significant
+39045,Fairfield,OH,10.4,Not significant
+39047,Fayette,OH,11.9,Not significant
+39049,Franklin,OH,11.8,Not significant
+39051,Fulton,OH,10.7,Not significant
+39053,Gallia,OH,12.3,Not significant
+39055,Geauga,OH,9.3,Not significant
+39057,Greene,OH,9.8,Not significant
+39059,Guernsey,OH,11.9,Not significant
+39061,Hamilton,OH,11.9,Not significant
+39063,Hancock,OH,10.7,Not significant
+39065,Hardin,OH,11.9,Not significant
+39067,Harrison,OH,11.8,Not significant
+39069,Henry,OH,10.5,Not significant
+39071,Highland,OH,11.8,Not significant
+39073,Hocking,OH,12.3,Not significant
+39075,Holmes,OH,11.7,Not significant
+39077,Huron,OH,11.1,Not significant
+39079,Jackson,OH,12.4,Not significant
+39081,Jefferson,OH,12.0,Not significant
+39083,Knox,OH,10.5,Not significant
+39085,Lake,OH,10.2,Not significant
+39087,Lawrence,OH,12.2,Not significant
+39089,Licking,OH,10.9,Not significant
+39091,Logan,OH,11.1,Not significant
+39093,Lorain,OH,11.5,Not significant
+39095,Lucas,OH,12.2,Not significant
+39097,Madison,OH,10.8,Not significant
+39099,Mahoning,OH,11.8,Not significant
+39101,Marion,OH,12.5,Not significant
+39103,Medina,OH,9.4,Not significant
+39105,Meigs,OH,13.5,Not significant
+39107,Mercer,OH,9.7,Not significant
+39109,Miami,OH,10.3,Not significant
+39111,Monroe,OH,12.0,Not significant
+39113,Montgomery,OH,12.5,Not significant
+39115,Morgan,OH,12.3,Not significant
+39117,Morrow,OH,11.0,Not significant
+39119,Muskingum,OH,12.0,Not significant
+39121,Noble,OH,11.8,Not significant
+39123,Ottawa,OH,9.6,Not significant
+39125,Paulding,OH,11.2,Not significant
+39127,Perry,OH,11.6,Not significant
+39129,Pickaway,OH,11.1,Not significant
+39131,Pike,OH,13.2,Not significant
+39133,Portage,OH,10.5,Not significant
+39135,Preble,OH,10.5,Not significant
+39137,Putnam,OH,9.8,Not significant
+39139,Richland,OH,12.1,Not significant
+39141,Ross,OH,12.6,Not significant
+39143,Sandusky,OH,11.6,Not significant
+39145,Scioto,OH,12.9,Not significant
+39147,Seneca,OH,11.1,Not significant
+39149,Shelby,OH,10.9,Not significant
+39151,Stark,OH,11.1,Not significant
+39153,Summit,OH,11.4,Not significant
+39155,Trumbull,OH,12.1,Not significant
+39157,Tuscarawas,OH,11.0,Not significant
+39159,Union,OH,9.3,Not significant
+39161,Van Wert,OH,10.6,Not significant
+39163,Vinton,OH,12.3,Not significant
+39165,Warren,OH,9.4,Not significant
+39167,Washington,OH,10.8,Not significant
+39169,Wayne,OH,10.8,Not significant
+39171,Williams,OH,11.6,Not significant
+39173,Wood,OH,10.2,Not significant
+39175,Wyandot,OH,10.2,Not significant
+40001,Adair,OK,15.2,Not significant
+40003,Alfalfa,OK,11.1,Not significant
+40005,Atoka,OK,12.7,Not significant
+40007,Beaver,OK,11.3,Not significant
+40009,Beckham,OK,12.4,Not significant
+40011,Blaine,OK,11.4,Not significant
+40013,Bryan,OK,12.0,Not significant
+40015,Caddo,OK,13.9,Not significant
+40017,Canadian,OK,9.9,Not significant
+40019,Carter,OK,11.9,Not significant
+40021,Cherokee,OK,13.1,Not significant
+40023,Choctaw,OK,13.8,Not significant
+40025,Cimarron,OK,10.1,Not significant
+40027,Cleveland,OK,10.7,Not significant
+40029,Coal,OK,13.9,Not significant
+40031,Comanche,OK,12.7,Not significant
+40033,Cotton,OK,12.1,Not significant
+40035,Craig,OK,13.2,Not significant
+40037,Creek,OK,11.2,Not significant
+40039,Custer,OK,11.8,Not significant
+40041,Delaware,OK,12.5,Not significant
+40043,Dewey,OK,11.0,Not significant
+40045,Ellis,OK,10.6,Not significant
+40047,Garfield,OK,11.3,Not significant
+40049,Garvin,OK,11.9,Not significant
+40051,Grady,OK,10.3,Not significant
+40053,Grant,OK,10.4,Not significant
+40055,Greer,OK,11.6,Not significant
+40057,Harmon,OK,13.8,Not significant
+40059,Harper,OK,11.2,Not significant
+40061,Haskell,OK,12.4,Not significant
+40063,Hughes,OK,13.4,Not significant
+40065,Jackson,OK,12.2,Not significant
+40067,Jefferson,OK,12.8,Not significant
+40069,Johnston,OK,13.2,Not significant
+40071,Kay,OK,11.9,Not significant
+40073,Kingfisher,OK,10.3,Not significant
+40075,Kiowa,OK,13.1,Not significant
+40077,Latimer,OK,13.8,Not significant
+40079,Le Flore,OK,13.0,Not significant
+40081,Lincoln,OK,11.4,Not significant
+40083,Logan,OK,10.3,Not significant
+40085,Love,OK,12.2,Not significant
+40087,McClain,OK,9.8,Not significant
+40089,McCurtain,OK,13.3,Not significant
+40091,McIntosh,OK,13.2,Not significant
+40093,Major,OK,10.5,Not significant
+40095,Marshall,OK,12.2,Not significant
+40097,Mayes,OK,12.1,Not significant
+40099,Murray,OK,11.3,Not significant
+40101,Muskogee,OK,13.4,Not significant
+40103,Noble,OK,10.5,Not significant
+40105,Nowata,OK,12.3,Not significant
+40107,Okfuskee,OK,14.7,Not significant
+40109,Oklahoma,OK,12.0,Not significant
+40111,Okmulgee,OK,13.2,Not significant
+40113,Osage,OK,11.4,Not significant
+40115,Ottawa,OK,13.2,Not significant
+40117,Pawnee,OK,11.5,Not significant
+40119,Payne,OK,11.7,Not significant
+40121,Pittsburg,OK,11.8,Not significant
+40123,Pontotoc,OK,10.9,Not significant
+40125,Pottawatomie,OK,11.5,Not significant
+40127,Pushmataha,OK,13.7,Not significant
+40129,Roger Mills,OK,11.3,Not significant
+40131,Rogers,OK,10.6,Not significant
+40133,Seminole,OK,13.7,Not significant
+40135,Sequoyah,OK,13.7,Not significant
+40137,Stephens,OK,11.4,Not significant
+40139,Texas,OK,13.2,Not significant
+40141,Tillman,OK,12.9,Not significant
+40143,Tulsa,OK,10.8,Not significant
+40145,Wagoner,OK,10.3,Not significant
+40147,Washington,OK,11.0,Not significant
+40149,Washita,OK,10.8,Not significant
+40151,Woods,OK,10.7,Not significant
+40153,Woodward,OK,10.7,Not significant
+41001,Baker,OR,9.8,Not significant
+41003,Benton,OR,9.3,Not significant
+41005,Clackamas,OR,8.6,Not significant
+41007,Clatsop,OR,9.5,Not significant
+41009,Columbia,OR,9.6,Not significant
+41011,Coos,OR,10.2,Not significant
+41013,Crook,OR,9.2,Not significant
+41015,Curry,OR,9.9,Not significant
+41017,Deschutes,OR,8.2,Not significant
+41019,Douglas,OR,10.5,Not significant
+41021,Gilliam,OR,10.2,Not significant
+41023,Grant,OR,10.0,Not significant
+41025,Harney,OR,11.0,Not significant
+41027,Hood River,OR,9.4,Not significant
+41029,Jackson,OR,10.0,Not significant
+41031,Jefferson,OR,11.0,Not significant
+41033,Josephine,OR,10.8,Not significant
+41035,Klamath,OR,11.2,Not significant
+41037,Lake,OR,11.0,Not significant
+41039,Lane,OR,9.3,Not significant
+41041,Lincoln,OR,10.1,Not significant
+41043,Linn,OR,10.1,Not significant
+41045,Malheur,OR,12.5,Not significant
+41047,Marion,OR,11.3,Not significant
+41049,Morrow,OR,12.7,Not significant
+41051,Multnomah,OR,9.1,Not significant
+41053,Polk,OR,9.6,Not significant
+41055,Sherman,OR,10.4,Not significant
+41057,Tillamook,OR,9.7,Not significant
+41059,Umatilla,OR,11.4,Not significant
+41061,Union,OR,10.1,Not significant
+41063,Wallowa,OR,8.7,Not significant
+41065,Wasco,OR,10.9,Not significant
+41067,Washington,OR,9.2,Not significant
+41069,Wheeler,OR,10.6,Not significant
+41071,Yamhill,OR,9.7,Not significant
+44001,Bristol,RI,7.9,Not significant
+44003,Kent,RI,9.6,Low-Low
+44005,Newport,RI,7.8,Not significant
+44007,Providence,RI,10.6,Not significant
+44009,Washington,RI,7.1,Low-Low
+45001,Abbeville,SC,13.2,Not significant
+45003,Aiken,SC,11.3,High-High
+45005,Allendale,SC,17.9,High-High
+45007,Anderson,SC,11.1,Not significant
+45009,Bamberg,SC,15.6,High-High
+45011,Barnwell,SC,15.9,High-High
+45013,Beaufort,SC,9.3,Not significant
+45015,Berkeley,SC,11.9,Not significant
+45017,Calhoun,SC,12.9,High-High
+45019,Charleston,SC,10.0,Not significant
+45021,Cherokee,SC,12.9,Not significant
+45023,Chester,SC,13.7,Not significant
+45025,Chesterfield,SC,14.8,Not significant
+45027,Clarendon,SC,15.0,Not significant
+45029,Colleton,SC,13.8,High-High
+45031,Darlington,SC,14.5,High-High
+45033,Dillon,SC,17.3,High-High
+45035,Dorchester,SC,11.4,Not significant
+45037,Edgefield,SC,13.6,Not significant
+45039,Fairfield,SC,15.4,Not significant
+45041,Florence,SC,13.2,High-High
+45043,Georgetown,SC,11.6,High-High
+45045,Greenville,SC,10.7,Not significant
+45047,Greenwood,SC,13.0,Not significant
+45049,Hampton,SC,17.1,Not significant
+45051,Horry,SC,10.9,Low-High
+45053,Jasper,SC,13.2,Not significant
+45055,Kershaw,SC,12.1,High-High
+45057,Lancaster,SC,11.3,Not significant
+45059,Laurens,SC,13.0,Not significant
+45061,Lee,SC,16.9,Not significant
+45063,Lexington,SC,10.5,Not significant
+45065,McCormick,SC,13.6,Not significant
+45067,Marion,SC,17.7,High-High
+45069,Marlboro,SC,17.4,High-High
+45071,Newberry,SC,13.1,Not significant
+45073,Oconee,SC,11.4,Not significant
+45075,Orangeburg,SC,15.7,Not significant
+45077,Pickens,SC,11.4,Not significant
+45079,Richland,SC,13.0,Not significant
+45081,Saluda,SC,13.3,Not significant
+45083,Spartanburg,SC,12.1,Not significant
+45085,Sumter,SC,13.8,Not significant
+45087,Union,SC,15.0,Not significant
+45089,Williamsburg,SC,16.3,High-High
+45091,York,SC,10.3,Not significant
+46003,Aurora,SD,9.8,Not significant
+46005,Beadle,SD,11.3,Not significant
+46007,Bennett,SD,17.3,High-High
+46009,Bon Homme,SD,10.7,Not significant
+46011,Brookings,SD,9.7,Not significant
+46013,Brown,SD,9.5,Not significant
+46015,Brule,SD,10.3,Not significant
+46017,Buffalo,SD,18.7,Not significant
+46019,Butte,SD,10.0,Not significant
+46021,Campbell,SD,9.1,Not significant
+46023,Charles Mix,SD,12.4,Not significant
+46025,Clark,SD,9.9,Not significant
+46027,Clay,SD,10.3,Not significant
+46029,Codington,SD,10.0,Not significant
+46031,Corson,SD,18.3,Not significant
+46033,Custer,SD,8.9,Not significant
+46035,Davison,SD,9.9,Not significant
+46037,Day,SD,10.5,Not significant
+46039,Deuel,SD,9.1,Not significant
+46041,Dewey,SD,18.0,Not significant
+46043,Douglas,SD,10.1,Not significant
+46045,Edmunds,SD,9.1,Not significant
+46047,Fall River,SD,10.9,Not significant
+46049,Faulk,SD,10.8,Not significant
+46051,Grant,SD,9.4,Not significant
+46053,Gregory,SD,10.2,Not significant
+46055,Haakon,SD,9.8,Not significant
+46057,Hamlin,SD,9.0,Not significant
+46059,Hand,SD,8.8,Not significant
+46061,Hanson,SD,9.9,Not significant
+46063,Harding,SD,8.5,Not significant
+46065,Hughes,SD,9.0,Not significant
+46067,Hutchinson,SD,9.3,Not significant
+46069,Hyde,SD,10.2,Not significant
+46071,Jackson,SD,17.1,High-High
+46073,Jerauld,SD,9.4,Not significant
+46075,Jones,SD,10.1,Low-High
+46077,Kingsbury,SD,9.1,Not significant
+46079,Lake,SD,9.1,Not significant
+46081,Lawrence,SD,8.8,Not significant
+46083,Lincoln,SD,8.1,Not significant
+46085,Lyman,SD,13.2,Not significant
+46087,McCook,SD,8.8,Not significant
+46089,McPherson,SD,10.1,Not significant
+46091,Marshall,SD,9.5,Not significant
+46093,Meade,SD,8.6,Not significant
+46095,Mellette,SD,18.3,High-High
+46097,Miner,SD,9.7,Not significant
+46099,Minnehaha,SD,10.0,Not significant
+46101,Moody,SD,9.6,Not significant
+46102,Oglala Lakota,SD,23.8,Not significant
+46103,Pennington,SD,9.9,Not significant
+46105,Perkins,SD,10.0,Not significant
+46107,Potter,SD,9.0,Not significant
+46109,Roberts,SD,12.8,Not significant
+46111,Sanborn,SD,9.6,Not significant
+46115,Spink,SD,9.5,Not significant
+46117,Stanley,SD,8.5,Not significant
+46119,Sully,SD,8.9,Not significant
+46121,Todd,SD,22.9,Not significant
+46123,Tripp,SD,11.6,High-High
+46125,Turner,SD,9.3,Not significant
+46127,Union,SD,8.6,Not significant
+46129,Walworth,SD,10.2,Not significant
+46135,Yankton,SD,9.4,Not significant
+46137,Ziebach,SD,18.1,Not significant
+47001,Anderson,TN,11.5,Not significant
+47003,Bedford,TN,12.3,Not significant
+47005,Benton,TN,12.6,Not significant
+47007,Bledsoe,TN,13.8,Not significant
+47009,Blount,TN,10.6,Not significant
+47011,Bradley,TN,11.5,Not significant
+47013,Campbell,TN,12.6,Not significant
+47015,Cannon,TN,11.9,Not significant
+47017,Carroll,TN,12.4,Not significant
+47019,Carter,TN,12.5,Not significant
+47021,Cheatham,TN,10.5,Not significant
+47023,Chester,TN,12.5,Not significant
+47025,Claiborne,TN,12.3,Not significant
+47027,Clay,TN,13.0,Not significant
+47029,Cocke,TN,13.2,Not significant
+47031,Coffee,TN,11.7,Not significant
+47033,Crockett,TN,12.8,Not significant
+47035,Cumberland,TN,11.7,Not significant
+47037,Davidson,TN,11.7,Not significant
+47039,Decatur,TN,13.5,Not significant
+47041,DeKalb,TN,13.0,Not significant
+47043,Dickson,TN,10.8,Not significant
+47045,Dyer,TN,12.6,High-High
+47047,Fayette,TN,12.0,High-High
+47049,Fentress,TN,12.8,Not significant
+47051,Franklin,TN,11.5,Not significant
+47053,Gibson,TN,12.5,Not significant
+47055,Giles,TN,12.2,Not significant
+47057,Grainger,TN,12.1,Not significant
+47059,Greene,TN,12.1,Not significant
+47061,Grundy,TN,13.1,Not significant
+47063,Hamblen,TN,12.9,Not significant
+47065,Hamilton,TN,11.0,Not significant
+47067,Hancock,TN,15.6,Not significant
+47069,Hardeman,TN,15.1,High-High
+47071,Hardin,TN,12.8,Not significant
+47073,Hawkins,TN,12.4,Not significant
+47075,Haywood,TN,16.5,Not significant
+47077,Henderson,TN,12.6,Not significant
+47079,Henry,TN,12.6,Not significant
+47081,Hickman,TN,11.8,Not significant
+47083,Houston,TN,11.7,Not significant
+47085,Humphreys,TN,11.9,Not significant
+47087,Jackson,TN,12.8,Not significant
+47089,Jefferson,TN,10.8,Not significant
+47091,Johnson,TN,13.4,Not significant
+47093,Knox,TN,11.1,Not significant
+47095,Lake,TN,17.8,Not significant
+47097,Lauderdale,TN,15.1,Not significant
+47099,Lawrence,TN,12.4,Not significant
+47101,Lewis,TN,11.9,Not significant
+47103,Lincoln,TN,11.7,Not significant
+47105,Loudon,TN,10.8,Not significant
+47107,McMinn,TN,12.4,Not significant
+47109,McNairy,TN,12.9,Not significant
+47111,Macon,TN,12.7,Not significant
+47113,Madison,TN,14.1,High-High
+47115,Marion,TN,12.6,Not significant
+47117,Marshall,TN,11.7,Not significant
+47119,Maury,TN,10.8,Not significant
+47121,Meigs,TN,12.2,Not significant
+47123,Monroe,TN,12.2,Not significant
+47125,Montgomery,TN,11.8,Not significant
+47127,Moore,TN,11.3,Not significant
+47129,Morgan,TN,12.4,Not significant
+47131,Obion,TN,13.0,Not significant
+47133,Overton,TN,12.4,Not significant
+47135,Perry,TN,13.0,Not significant
+47137,Pickett,TN,13.3,Not significant
+47139,Polk,TN,11.7,Not significant
+47141,Putnam,TN,11.7,Not significant
+47143,Rhea,TN,12.8,Not significant
+47145,Roane,TN,11.1,Not significant
+47147,Robertson,TN,11.1,Not significant
+47149,Rutherford,TN,11.1,Not significant
+47151,Scott,TN,14.0,Not significant
+47153,Sequatchie,TN,13.1,Not significant
+47155,Sevier,TN,11.5,Not significant
+47157,Shelby,TN,14.6,High-High
+47159,Smith,TN,11.2,Not significant
+47161,Stewart,TN,11.0,Not significant
+47163,Sullivan,TN,11.9,Not significant
+47165,Sumner,TN,10.5,Not significant
+47167,Tipton,TN,12.3,High-High
+47169,Trousdale,TN,12.3,Not significant
+47171,Unicoi,TN,12.6,Not significant
+47173,Union,TN,11.7,Not significant
+47175,Van Buren,TN,11.8,Not significant
+47177,Warren,TN,13.1,Not significant
+47179,Washington,TN,11.2,Not significant
+47181,Wayne,TN,12.8,Not significant
+47183,Weakley,TN,12.8,Not significant
+47185,White,TN,12.4,Not significant
+47187,Williamson,TN,8.5,Not significant
+47189,Wilson,TN,9.8,Not significant
+48001,Anderson,TX,13.0,Not significant
+48003,Andrews,TX,12.9,Not significant
+48005,Angelina,TX,13.0,Not significant
+48007,Aransas,TX,11.4,Not significant
+48009,Archer,TX,9.9,Not significant
+48011,Armstrong,TX,9.4,Not significant
+48013,Atascosa,TX,14.0,Not significant
+48015,Austin,TX,11.8,Not significant
+48017,Bailey,TX,14.3,High-High
+48019,Bandera,TX,10.8,Not significant
+48021,Bastrop,TX,12.0,Not significant
+48023,Baylor,TX,11.6,Not significant
+48025,Bee,TX,14.6,Not significant
+48027,Bell,TX,13.0,Not significant
+48029,Bexar,TX,13.8,Not significant
+48031,Blanco,TX,9.2,Not significant
+48033,Borden,TX,9.3,Not significant
+48035,Bosque,TX,10.5,Not significant
+48037,Bowie,TX,12.1,Not significant
+48039,Brazoria,TX,11.3,Not significant
+48041,Brazos,TX,12.5,Not significant
+48043,Brewster,TX,10.5,Low-High
+48045,Briscoe,TX,13.3,Not significant
+48047,Brooks,TX,18.2,High-High
+48049,Brown,TX,11.4,Not significant
+48051,Burleson,TX,11.0,Not significant
+48053,Burnet,TX,10.3,Not significant
+48055,Caldwell,TX,13.5,Not significant
+48057,Calhoun,TX,12.2,Not significant
+48059,Callahan,TX,10.2,Not significant
+48061,Cameron,TX,17.5,High-High
+48063,Camp,TX,13.7,Not significant
+48065,Carson,TX,9.3,Not significant
+48067,Cass,TX,12.0,Not significant
+48069,Castro,TX,13.7,Not significant
+48071,Chambers,TX,10.7,Not significant
+48073,Cherokee,TX,12.6,Not significant
+48075,Childress,TX,12.0,Not significant
+48077,Clay,TX,9.8,Not significant
+48079,Cochran,TX,17.1,Not significant
+48081,Coke,TX,11.8,Not significant
+48083,Coleman,TX,11.3,Not significant
+48085,Collin,TX,9.1,Not significant
+48087,Collingsworth,TX,12.7,Not significant
+48089,Colorado,TX,11.6,Not significant
+48091,Comal,TX,9.2,Not significant
+48093,Comanche,TX,11.4,Not significant
+48095,Concho,TX,12.7,Not significant
+48097,Cooke,TX,10.8,Not significant
+48099,Coryell,TX,11.5,Not significant
+48101,Cottle,TX,13.9,Not significant
+48103,Crane,TX,14.5,Not significant
+48105,Crockett,TX,13.4,Not significant
+48107,Crosby,TX,14.6,Not significant
+48109,Culberson,TX,16.2,High-High
+48111,Dallam,TX,14.6,Not significant
+48113,Dallas,TX,12.5,Not significant
+48115,Dawson,TX,15.3,Not significant
+48117,Deaf Smith,TX,16.0,Not significant
+48119,Delta,TX,10.9,Not significant
+48121,Denton,TX,9.6,Not significant
+48123,DeWitt,TX,13.1,Not significant
+48125,Dickens,TX,12.2,Not significant
+48127,Dimmit,TX,21.5,High-High
+48129,Donley,TX,10.9,Not significant
+48131,Duval,TX,17.0,High-High
+48133,Eastland,TX,11.4,Not significant
+48135,Ector,TX,13.6,Not significant
+48137,Edwards,TX,13.7,Not significant
+48139,Ellis,TX,10.9,Not significant
+48141,El Paso,TX,15.3,Not significant
+48143,Erath,TX,11.0,Not significant
+48145,Falls,TX,13.8,Not significant
+48147,Fannin,TX,11.4,Not significant
+48149,Fayette,TX,10.1,Not significant
+48151,Fisher,TX,10.8,Not significant
+48153,Floyd,TX,14.4,High-High
+48155,Foard,TX,13.6,Not significant
+48157,Fort Bend,TX,11.1,Not significant
+48159,Franklin,TX,9.9,Not significant
+48161,Freestone,TX,11.9,Not significant
+48163,Frio,TX,16.5,High-High
+48165,Gaines,TX,12.3,Not significant
+48167,Galveston,TX,10.8,Not significant
+48169,Garza,TX,14.5,Not significant
+48171,Gillespie,TX,9.5,Not significant
+48173,Glasscock,TX,9.9,Not significant
+48175,Goliad,TX,11.6,Not significant
+48177,Gonzales,TX,13.7,Not significant
+48179,Gray,TX,12.4,Not significant
+48181,Grayson,TX,10.6,Not significant
+48183,Gregg,TX,12.3,Not significant
+48185,Grimes,TX,12.3,Not significant
+48187,Guadalupe,TX,11.6,Not significant
+48189,Hale,TX,15.0,High-High
+48191,Hall,TX,13.6,Not significant
+48193,Hamilton,TX,11.0,Not significant
+48195,Hansford,TX,12.3,Not significant
+48197,Hardeman,TX,11.9,Not significant
+48199,Hardin,TX,10.4,Not significant
+48201,Harris,TX,13.2,Not significant
+48203,Harrison,TX,11.9,Not significant
+48205,Hartley,TX,10.8,Not significant
+48207,Haskell,TX,12.3,Not significant
+48209,Hays,TX,10.8,Not significant
+48211,Hemphill,TX,9.7,Not significant
+48213,Henderson,TX,11.3,Not significant
+48215,Hidalgo,TX,17.7,High-High
+48217,Hill,TX,11.5,Not significant
+48219,Hockley,TX,12.9,High-High
+48221,Hood,TX,9.2,Not significant
+48223,Hopkins,TX,11.2,Not significant
+48225,Houston,TX,13.5,Not significant
+48227,Howard,TX,13.1,Not significant
+48229,Hudspeth,TX,17.4,High-High
+48231,Hunt,TX,11.2,Not significant
+48233,Hutchinson,TX,11.0,Not significant
+48235,Irion,TX,10.3,Not significant
+48237,Jack,TX,11.8,Not significant
+48239,Jackson,TX,12.1,Not significant
+48241,Jasper,TX,12.9,Not significant
+48243,Jeff Davis,TX,13.1,High-High
+48245,Jefferson,TX,14.2,Not significant
+48247,Jim Hogg,TX,20.2,High-High
+48249,Jim Wells,TX,16.2,High-High
+48251,Johnson,TX,11.0,Not significant
+48253,Jones,TX,12.9,Not significant
+48255,Karnes,TX,14.4,Not significant
+48257,Kaufman,TX,11.5,Not significant
+48259,Kendall,TX,8.8,Not significant
+48261,Kenedy,TX,14.9,High-High
+48263,Kent,TX,9.3,Not significant
+48265,Kerr,TX,10.8,Not significant
+48267,Kimble,TX,11.7,Not significant
+48269,King,TX,12.2,Not significant
+48271,Kinney,TX,13.2,High-High
+48273,Kleberg,TX,15.4,High-High
+48275,Knox,TX,12.5,Not significant
+48277,Lamar,TX,11.9,Not significant
+48279,Lamb,TX,14.3,High-High
+48281,Lampasas,TX,11.0,Not significant
+48283,La Salle,TX,16.6,High-High
+48285,Lavaca,TX,11.1,Not significant
+48287,Lee,TX,12.4,Not significant
+48289,Leon,TX,11.4,Not significant
+48291,Liberty,TX,13.8,Not significant
+48293,Limestone,TX,13.1,Not significant
+48295,Lipscomb,TX,12.1,Not significant
+48297,Live Oak,TX,14.2,High-High
+48299,Llano,TX,10.1,Not significant
+48303,Lubbock,TX,12.0,High-High
+48305,Lynn,TX,13.4,Not significant
+48307,McCulloch,TX,11.9,Not significant
+48309,McLennan,TX,12.2,Not significant
+48311,McMullen,TX,14.1,High-High
+48313,Madison,TX,12.9,Not significant
+48315,Marion,TX,12.8,Not significant
+48317,Martin,TX,11.5,Not significant
+48319,Mason,TX,9.9,Not significant
+48321,Matagorda,TX,13.9,Not significant
+48323,Maverick,TX,18.1,High-High
+48325,Medina,TX,12.4,High-High
+48327,Menard,TX,12.1,Not significant
+48329,Midland,TX,11.4,Not significant
+48331,Milam,TX,11.9,Not significant
+48333,Mills,TX,9.9,Not significant
+48335,Mitchell,TX,13.5,Not significant
+48337,Montague,TX,10.5,Not significant
+48339,Montgomery,TX,10.4,Not significant
+48341,Moore,TX,14.7,Not significant
+48343,Morris,TX,12.5,Not significant
+48345,Motley,TX,10.5,Not significant
+48347,Nacogdoches,TX,13.0,Not significant
+48349,Navarro,TX,13.5,Not significant
+48351,Newton,TX,14.1,Not significant
+48353,Nolan,TX,14.0,Not significant
+48355,Nueces,TX,14.5,Not significant
+48357,Ochiltree,TX,13.5,Not significant
+48359,Oldham,TX,11.3,Not significant
+48361,Orange,TX,10.9,Not significant
+48363,Palo Pinto,TX,11.6,Not significant
+48365,Panola,TX,11.3,High-High
+48367,Parker,TX,9.2,Not significant
+48369,Parmer,TX,13.5,High-High
+48371,Pecos,TX,16.0,Not significant
+48373,Polk,TX,12.5,Not significant
+48375,Potter,TX,14.4,Not significant
+48377,Presidio,TX,17.8,High-High
+48379,Rains,TX,10.3,Not significant
+48381,Randall,TX,10.0,Not significant
+48383,Reagan,TX,13.7,Not significant
+48385,Real,TX,12.6,Not significant
+48387,Red River,TX,12.5,Not significant
+48389,Reeves,TX,17.5,Not significant
+48391,Refugio,TX,14.0,Not significant
+48393,Roberts,TX,8.9,Not significant
+48395,Robertson,TX,12.3,Not significant
+48397,Rockwall,TX,8.7,Not significant
+48399,Runnels,TX,11.8,Not significant
+48401,Rusk,TX,12.2,Not significant
+48403,Sabine,TX,11.1,Low-High
+48405,San Augustine,TX,15.2,Not significant
+48407,San Jacinto,TX,12.7,Not significant
+48409,San Patricio,TX,13.9,Not significant
+48411,San Saba,TX,12.0,Not significant
+48413,Schleicher,TX,11.9,Not significant
+48415,Scurry,TX,12.4,Not significant
+48417,Shackelford,TX,9.5,Not significant
+48419,Shelby,TX,13.7,Not significant
+48421,Sherman,TX,11.2,Not significant
+48423,Smith,TX,11.7,Not significant
+48425,Somervell,TX,9.8,Not significant
+48427,Starr,TX,20.5,High-High
+48429,Stephens,TX,11.8,Not significant
+48431,Sterling,TX,9.4,Not significant
+48433,Stonewall,TX,11.5,Not significant
+48435,Sutton,TX,14.0,Not significant
+48437,Swisher,TX,15.5,Not significant
+48439,Tarrant,TX,11.4,Not significant
+48441,Taylor,TX,11.3,Not significant
+48443,Terrell,TX,10.4,Not significant
+48445,Terry,TX,15.1,High-High
+48447,Throckmorton,TX,11.0,Not significant
+48449,Titus,TX,14.0,Not significant
+48451,Tom Green,TX,11.9,Not significant
+48453,Travis,TX,9.5,Not significant
+48455,Trinity,TX,11.8,Not significant
+48457,Tyler,TX,12.7,Not significant
+48459,Upshur,TX,11.4,Not significant
+48461,Upton,TX,14.8,Not significant
+48463,Uvalde,TX,14.6,High-High
+48465,Val Verde,TX,15.7,Not significant
+48467,Van Zandt,TX,10.7,Not significant
+48469,Victoria,TX,12.9,Not significant
+48471,Walker,TX,13.8,Not significant
+48473,Waller,TX,12.2,Not significant
+48475,Ward,TX,13.5,High-High
+48477,Washington,TX,10.7,Not significant
+48479,Webb,TX,16.8,High-High
+48481,Wharton,TX,12.9,Not significant
+48483,Wheeler,TX,11.8,Not significant
+48485,Wichita,TX,11.6,Not significant
+48487,Wilbarger,TX,14.2,Not significant
+48489,Willacy,TX,19.0,High-High
+48491,Williamson,TX,9.5,Not significant
+48493,Wilson,TX,11.0,Not significant
+48495,Winkler,TX,13.3,Not significant
+48497,Wise,TX,10.3,Not significant
+48499,Wood,TX,10.6,Not significant
+48501,Yoakum,TX,13.0,High-High
+48503,Young,TX,10.8,Not significant
+48505,Zapata,TX,20.1,High-High
+48507,Zavala,TX,21.4,High-High
+49001,Beaver,UT,8.9,Not significant
+49003,Box Elder,UT,8.9,Not significant
+49005,Cache,UT,9.5,Low-Low
+49007,Carbon,UT,10.8,Not significant
+49009,Daggett,UT,9.4,Not significant
+49011,Davis,UT,8.4,Low-Low
+49013,Duchesne,UT,10.2,Not significant
+49015,Emery,UT,9.4,Not significant
+49017,Garfield,UT,8.9,Not significant
+49019,Grand,UT,9.3,Not significant
+49021,Iron,UT,9.7,Not significant
+49023,Juab,UT,8.9,Not significant
+49025,Kane,UT,8.9,Not significant
+49027,Millard,UT,10.1,Not significant
+49029,Morgan,UT,7.5,Not significant
+49031,Piute,UT,11.0,Not significant
+49033,Rich,UT,9.4,Low-Low
+49035,Salt Lake,UT,8.7,Low-Low
+49037,San Juan,UT,13.7,High-Low
+49039,Sanpete,UT,10.3,Not significant
+49041,Sevier,UT,9.1,Not significant
+49043,Summit,UT,7.2,Low-Low
+49045,Tooele,UT,9.4,Low-Low
+49047,Uintah,UT,10.2,Not significant
+49049,Utah,UT,8.8,Low-Low
+49051,Wasatch,UT,7.4,Not significant
+49053,Washington,UT,8.8,Not significant
+49055,Wayne,UT,9.9,Not significant
+49057,Weber,UT,8.9,Not significant
+50001,Addison,VT,6.5,Low-Low
+50003,Bennington,VT,7.3,Low-Low
+50005,Caledonia,VT,7.7,Low-Low
+50007,Chittenden,VT,6.2,Low-Low
+50009,Essex,VT,8.6,Not significant
+50011,Franklin,VT,7.9,Low-Low
+50013,Grand Isle,VT,6.9,Not significant
+50015,Lamoille,VT,6.8,Low-Low
+50017,Orange,VT,7.2,Low-Low
+50019,Orleans,VT,8.1,Low-Low
+50021,Rutland,VT,7.6,Low-Low
+50023,Washington,VT,7.1,Low-Low
+50025,Windham,VT,7.2,Low-Low
+50027,Windsor,VT,6.9,Low-Low
+51001,Accomack,VA,13.4,Not significant
+51003,Albemarle,VA,8.7,Not significant
+51005,Alleghany,VA,11.0,Not significant
+51007,Amelia,VA,12.8,Not significant
+51009,Amherst,VA,11.8,Not significant
+51011,Appomattox,VA,11.7,Not significant
+51013,Arlington,VA,8.5,Not significant
+51015,Augusta,VA,10.3,Not significant
+51017,Bath,VA,12.6,Not significant
+51019,Bedford,VA,10.1,Not significant
+51021,Bland,VA,10.5,Not significant
+51023,Botetourt,VA,9.5,Not significant
+51025,Brunswick,VA,15.1,High-High
+51027,Buchanan,VA,13.2,High-High
+51029,Buckingham,VA,13.6,Not significant
+51031,Campbell,VA,11.3,Not significant
+51033,Caroline,VA,12.0,Not significant
+51035,Carroll,VA,11.5,Not significant
+51036,Charles City,VA,13.7,Not significant
+51037,Charlotte,VA,14.0,High-High
+51041,Chesterfield,VA,10.8,Not significant
+51043,Clarke,VA,9.1,Not significant
+51045,Craig,VA,10.2,Not significant
+51047,Culpeper,VA,10.9,Not significant
+51049,Cumberland,VA,12.1,Not significant
+51051,Dickenson,VA,12.6,Not significant
+51053,Dinwiddie,VA,11.8,Not significant
+51057,Essex,VA,13.5,Not significant
+51059,Fairfax,VA,9.5,Not significant
+51061,Fauquier,VA,9.5,Not significant
+51063,Floyd,VA,9.9,Not significant
+51065,Fluvanna,VA,9.9,Not significant
+51067,Franklin,VA,11.0,Not significant
+51069,Frederick,VA,9.6,Not significant
+51071,Giles,VA,10.6,Not significant
+51073,Gloucester,VA,9.9,Not significant
+51075,Goochland,VA,8.7,Not significant
+51077,Grayson,VA,13.1,Not significant
+51079,Greene,VA,10.4,Not significant
+51081,Greensville,VA,15.6,High-High
+51083,Halifax,VA,14.3,Not significant
+51085,Hanover,VA,9.3,Not significant
+51087,Henrico,VA,10.8,Not significant
+51089,Henry,VA,13.4,Not significant
+51091,Highland,VA,9.4,Not significant
+51093,Isle of Wight,VA,10.8,Not significant
+51095,James City,VA,9.1,Not significant
+51097,King and Queen,VA,12.6,Not significant
+51099,King George,VA,10.3,Not significant
+51101,King William,VA,10.3,Not significant
+51103,Lancaster,VA,11.6,Not significant
+51105,Lee,VA,13.6,Not significant
+51107,Loudoun,VA,8.9,Not significant
+51109,Louisa,VA,10.9,Not significant
+51111,Lunenburg,VA,14.7,High-High
+51113,Madison,VA,10.2,Not significant
+51115,Mathews,VA,10.1,Not significant
+51117,Mecklenburg,VA,13.6,High-High
+51119,Middlesex,VA,10.8,Not significant
+51121,Montgomery,VA,11.0,Not significant
+51125,Nelson,VA,10.7,Not significant
+51127,New Kent,VA,9.9,Not significant
+51131,Northampton,VA,12.9,Not significant
+51133,Northumberland,VA,10.8,Not significant
+51135,Nottoway,VA,14.5,Not significant
+51137,Orange,VA,10.2,Not significant
+51139,Page,VA,10.7,Not significant
+51141,Patrick,VA,11.4,Not significant
+51143,Pittsylvania,VA,13.0,Not significant
+51145,Powhatan,VA,9.4,Not significant
+51147,Prince Edward,VA,14.3,Not significant
+51149,Prince George,VA,12.3,Not significant
+51153,Prince William,VA,10.8,Not significant
+51155,Pulaski,VA,10.8,Not significant
+51157,Rappahannock,VA,10.1,Not significant
+51159,Richmond,VA,12.7,Not significant
+51161,Roanoke,VA,9.5,Not significant
+51163,Rockbridge,VA,10.1,Not significant
+51165,Rockingham,VA,10.1,Not significant
+51167,Russell,VA,11.8,Not significant
+51169,Scott,VA,12.1,Not significant
+51171,Shenandoah,VA,11.0,Not significant
+51173,Smyth,VA,11.8,Not significant
+51175,Southampton,VA,12.1,High-High
+51177,Spotsylvania,VA,11.1,Not significant
+51179,Stafford,VA,10.2,Not significant
+51181,Surry,VA,12.4,Not significant
+51183,Sussex,VA,14.4,High-High
+51185,Tazewell,VA,12.4,Not significant
+51187,Warren,VA,10.7,Not significant
+51191,Washington,VA,10.3,Not significant
+51193,Westmoreland,VA,13.2,Not significant
+51195,Wise,VA,12.7,Not significant
+51197,Wythe,VA,11.0,Not significant
+51199,York,VA,9.4,Not significant
+51510,Alexandria,VA,9.8,Not significant
+51520,Bristol,VA,11.8,Not significant
+51530,Buena Vista,VA,11.9,Not significant
+51540,Charlottesville,VA,11.5,Not significant
+51550,Chesapeake,VA,11.6,Not significant
+51570,Colonial Heights,VA,10.5,Not significant
+51580,Covington,VA,13.4,Not significant
+51590,Danville,VA,16.6,Not significant
+51595,Emporia,VA,16.6,Not significant
+51600,Fairfax,VA,10.2,Not significant
+51610,Falls Church,VA,7.8,Not significant
+51620,Franklin,VA,15.1,Not significant
+51630,Fredericksburg,VA,11.6,Not significant
+51640,Galax,VA,13.9,Not significant
+51650,Hampton,VA,13.8,Not significant
+51660,Harrisonburg,VA,13.9,Not significant
+51670,Hopewell,VA,16.1,Not significant
+51678,Lexington,VA,10.5,Not significant
+51680,Lynchburg,VA,12.5,Not significant
+51683,Manassas,VA,11.8,Not significant
+51685,Manassas Park,VA,13.9,Not significant
+51690,Martinsville,VA,15.9,Not significant
+51700,Newport News,VA,13.3,Not significant
+51710,Norfolk,VA,13.6,Not significant
+51720,Norton,VA,13.1,Not significant
+51730,Petersburg,VA,17.0,Not significant
+51735,Poquoson,VA,8.8,Not significant
+51740,Portsmouth,VA,14.9,Not significant
+51750,Radford,VA,13.7,Not significant
+51760,Richmond,VA,13.5,Not significant
+51770,Roanoke,VA,13.2,Not significant
+51775,Salem,VA,10.4,Not significant
+51790,Staunton,VA,10.7,Not significant
+51800,Suffolk,VA,12.1,Not significant
+51810,Virginia Beach,VA,11.2,Not significant
+51820,Waynesboro,VA,11.4,Not significant
+51830,Williamsburg,VA,11.3,Not significant
+51840,Winchester,VA,12.9,Not significant
+53001,Adams,WA,13.1,Not significant
+53003,Asotin,WA,9.3,Not significant
+53005,Benton,WA,9.4,Not significant
+53007,Chelan,WA,8.7,Not significant
+53009,Clallam,WA,8.2,Low-Low
+53011,Clark,WA,8.4,Not significant
+53013,Columbia,WA,8.7,Not significant
+53015,Cowlitz,WA,9.3,Not significant
+53017,Douglas,WA,9.5,Not significant
+53019,Ferry,WA,10.4,Not significant
+53021,Franklin,WA,11.3,Not significant
+53023,Garfield,WA,8.3,Not significant
+53025,Grant,WA,10.8,Not significant
+53027,Grays Harbor,WA,10.5,Not significant
+53029,Island,WA,7.7,Low-Low
+53031,Jefferson,WA,8.0,Not significant
+53033,King,WA,7.2,Not significant
+53035,Kitsap,WA,8.3,Not significant
+53037,Kittitas,WA,8.9,Not significant
+53039,Klickitat,WA,8.7,Not significant
+53041,Lewis,WA,9.6,Not significant
+53043,Lincoln,WA,8.3,Not significant
+53045,Mason,WA,9.2,Not significant
+53047,Okanogan,WA,10.4,Not significant
+53049,Pacific,WA,9.9,Not significant
+53051,Pend Oreille,WA,9.3,Not significant
+53053,Pierce,WA,9.9,Not significant
+53055,San Juan,WA,7.0,Low-Low
+53057,Skagit,WA,8.5,Low-Low
+53059,Skamania,WA,8.2,Not significant
+53061,Snohomish,WA,8.3,Low-Low
+53063,Spokane,WA,9.1,Not significant
+53065,Stevens,WA,9.1,Not significant
+53067,Thurston,WA,8.9,Not significant
+53069,Wahkiakum,WA,9.7,Not significant
+53071,Walla Walla,WA,9.2,Not significant
+53073,Whatcom,WA,7.9,Low-Low
+53075,Whitman,WA,9.9,Not significant
+53077,Yakima,WA,12.1,Not significant
+54001,Barbour,WV,13.8,Not significant
+54003,Berkeley,WV,12.0,Not significant
+54005,Boone,WV,13.1,Not significant
+54007,Braxton,WV,14.4,High-High
+54009,Brooke,WV,11.7,Not significant
+54011,Cabell,WV,13.2,Not significant
+54013,Calhoun,WV,15.1,Not significant
+54015,Clay,WV,14.2,High-High
+54017,Doddridge,WV,13.2,Not significant
+54019,Fayette,WV,13.8,High-High
+54021,Gilmer,WV,14.5,Not significant
+54023,Grant,WV,12.2,Not significant
+54025,Greenbrier,WV,12.9,Not significant
+54027,Hampshire,WV,12.4,Not significant
+54029,Hancock,WV,12.5,Not significant
+54031,Hardy,WV,14.2,Not significant
+54033,Harrison,WV,12.6,High-High
+54035,Jackson,WV,13.4,Not significant
+54037,Jefferson,WV,11.2,Not significant
+54039,Kanawha,WV,12.4,Not significant
+54041,Lewis,WV,13.4,Not significant
+54043,Lincoln,WV,14.4,Not significant
+54045,Logan,WV,14.2,High-High
+54047,McDowell,WV,17.4,Not significant
+54049,Marion,WV,12.6,Not significant
+54051,Marshall,WV,12.4,Not significant
+54053,Mason,WV,13.2,Not significant
+54055,Mercer,WV,13.6,Not significant
+54057,Mineral,WV,11.7,Not significant
+54059,Mingo,WV,15.8,High-High
+54061,Monongalia,WV,12.1,Not significant
+54063,Monroe,WV,13.1,Not significant
+54065,Morgan,WV,12.2,Not significant
+54067,Nicholas,WV,12.6,High-High
+54069,Ohio,WV,12.0,Not significant
+54071,Pendleton,WV,12.6,Not significant
+54073,Pleasants,WV,12.2,Not significant
+54075,Pocahontas,WV,13.7,Not significant
+54077,Preston,WV,12.6,Not significant
+54079,Putnam,WV,11.3,Not significant
+54081,Raleigh,WV,14.2,High-High
+54083,Randolph,WV,12.7,Not significant
+54085,Ritchie,WV,13.3,Not significant
+54087,Roane,WV,14.5,Not significant
+54089,Summers,WV,14.3,Not significant
+54091,Taylor,WV,12.6,Not significant
+54093,Tucker,WV,11.9,Not significant
+54095,Tyler,WV,12.8,Not significant
+54097,Upshur,WV,13.3,Not significant
+54099,Wayne,WV,13.1,Not significant
+54101,Webster,WV,14.1,High-High
+54103,Wetzel,WV,12.8,Not significant
+54105,Wirt,WV,13.3,Not significant
+54107,Wood,WV,13.0,Not significant
+54109,Wyoming,WV,14.3,High-High
+55001,Adams,WI,11.2,Not significant
+55003,Ashland,WI,10.8,Not significant
+55005,Barron,WI,9.8,Not significant
+55007,Bayfield,WI,9.2,Not significant
+55009,Brown,WI,9.3,Not significant
+55011,Buffalo,WI,9.4,Not significant
+55013,Burnett,WI,10.0,Not significant
+55015,Calumet,WI,8.5,Not significant
+55017,Chippewa,WI,9.4,Not significant
+55019,Clark,WI,10.2,Not significant
+55021,Columbia,WI,9.0,Not significant
+55023,Crawford,WI,10.1,Not significant
+55025,Dane,WI,8.1,Not significant
+55027,Dodge,WI,9.2,Not significant
+55029,Door,WI,8.6,Not significant
+55031,Douglas,WI,9.4,Not significant
+55033,Dunn,WI,9.3,Not significant
+55035,Eau Claire,WI,8.9,Not significant
+55037,Florence,WI,9.2,Not significant
+55039,Fond du Lac,WI,9.3,Not significant
+55041,Forest,WI,12.0,Not significant
+55043,Grant,WI,10.3,Not significant
+55045,Green,WI,8.7,Not significant
+55047,Green Lake,WI,10.1,Not significant
+55049,Iowa,WI,8.6,Not significant
+55051,Iron,WI,9.6,Not significant
+55053,Jackson,WI,10.6,Not significant
+55055,Jefferson,WI,8.9,Not significant
+55057,Juneau,WI,10.9,Not significant
+55059,Kenosha,WI,10.0,Not significant
+55061,Kewaunee,WI,9.2,Not significant
+55063,La Crosse,WI,9.3,Not significant
+55065,Lafayette,WI,9.8,Not significant
+55067,Langlade,WI,10.0,Not significant
+55069,Lincoln,WI,9.5,Not significant
+55071,Manitowoc,WI,9.2,Not significant
+55073,Marathon,WI,8.8,Not significant
+55075,Marinette,WI,9.9,Not significant
+55077,Marquette,WI,10.1,Not significant
+55078,Menominee,WI,15.3,Not significant
+55079,Milwaukee,WI,12.4,Not significant
+55081,Monroe,WI,10.4,Not significant
+55083,Oconto,WI,9.4,Not significant
+55085,Oneida,WI,9.3,Not significant
+55087,Outagamie,WI,8.9,Not significant
+55089,Ozaukee,WI,7.8,Not significant
+55091,Pepin,WI,9.0,Not significant
+55093,Pierce,WI,8.9,Low-Low
+55095,Polk,WI,9.2,Not significant
+55097,Portage,WI,8.7,Not significant
+55099,Price,WI,10.0,Not significant
+55101,Racine,WI,10.4,Not significant
+55103,Richland,WI,10.1,Not significant
+55105,Rock,WI,10.3,Not significant
+55107,Rusk,WI,10.6,Not significant
+55109,St. Croix,WI,8.1,Low-Low
+55111,Sauk,WI,9.8,Not significant
+55113,Sawyer,WI,10.4,Not significant
+55115,Shawano,WI,9.7,Not significant
+55117,Sheboygan,WI,9.3,Not significant
+55119,Taylor,WI,9.5,Not significant
+55121,Trempealeau,WI,9.8,Not significant
+55123,Vernon,WI,9.7,Not significant
+55125,Vilas,WI,8.9,Not significant
+55127,Walworth,WI,9.2,Not significant
+55129,Washburn,WI,9.7,Not significant
+55131,Washington,WI,8.1,Not significant
+55133,Waukesha,WI,8.2,Not significant
+55135,Waupaca,WI,10.0,Not significant
+55137,Waushara,WI,10.2,Not significant
+55139,Winnebago,WI,9.9,Not significant
+55141,Wood,WI,9.7,Not significant
+56001,Albany,WY,9.2,Not significant
+56003,Big Horn,WY,9.8,Not significant
+56005,Campbell,WY,9.1,Not significant
+56007,Carbon,WY,10.7,Not significant
+56009,Converse,WY,9.3,Not significant
+56011,Crook,WY,8.4,Not significant
+56013,Fremont,WY,10.1,Not significant
+56015,Goshen,WY,9.7,Not significant
+56017,Hot Springs,WY,10.0,Not significant
+56019,Johnson,WY,9.3,Not significant
+56021,Laramie,WY,9.3,Not significant
+56023,Lincoln,WY,8.9,Not significant
+56025,Natrona,WY,9.6,Not significant
+56027,Niobrara,WY,9.8,Not significant
+56029,Park,WY,8.7,Low-Low
+56031,Platte,WY,9.6,Not significant
+56033,Sheridan,WY,8.4,Not significant
+56035,Sublette,WY,8.4,Not significant
+56037,Sweetwater,WY,10.0,Not significant
+56039,Teton,WY,7.3,Not significant
+56041,Uinta,WY,9.3,Low-Low
+56043,Washakie,WY,10.3,Not significant
+56045,Weston,WY,9.7,Not significant

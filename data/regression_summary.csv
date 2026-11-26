@@ -1,0 +1,3 @@
+model,r2,residual_morans_I,p
+OLS on 5 risk factors,0.849,0.633,0.001
+"plus neighbour-average diabetes (OLS approximation of spatial lag, biased)",0.876,0.388,0.001
